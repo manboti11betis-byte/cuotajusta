@@ -1,6 +1,6 @@
 // Este archivo lo actualiza automaticamente la GitHub Action.
 window.DATOS_LIGAS = {
- "actualizado": "2026-11-30",
+ "actualizado": "2026-12-01",
  "competiciones": {
   "Mundial 2026": {
    "codigo": "WC",
@@ -6643,8 +6643,8 @@ window.DATOS_LIGAS = {
      1.0
     ],
     "Espanyol": [
+     0.86,
      1.0,
-     1.17,
      1.14,
      1.0
     ],
@@ -6652,7 +6652,7 @@ window.DATOS_LIGAS = {
      1.14,
      1.0,
      0.1,
-     2.33
+     2.0
     ],
     "Levante": [
      2.14,
@@ -6723,6 +6723,11 @@ window.DATOS_LIGAS = {
    },
    "plantillas": {
     "Athletic": [
+     [
+      "Beñat Larrea",
+      "DEL",
+      0
+     ],
      [
       "Christian Imga",
       "DEL",
@@ -8602,6 +8607,11 @@ window.DATOS_LIGAS = {
       0
      ],
      [
+      "Ibón Martínez",
+      "DEL",
+      0
+     ],
+     [
       "Lucas Boyé",
       "DEL",
       0
@@ -8760,6 +8770,11 @@ window.DATOS_LIGAS = {
      ],
      [
       "Lucas Cepeda",
+      "DEL",
+      0
+     ],
+     [
+      "Mínguez",
       "DEL",
       0
      ],
@@ -9426,11 +9441,6 @@ window.DATOS_LIGAS = {
     "Santander": "https://crests.football-data.org/5335.png"
    },
    "partidos": [
-    [
-     "Espanyol",
-     "Getafe",
-     "2026-11-30T20:00:00Z"
-    ],
     [
      "Real Sociedad",
      "Real Madrid",
@@ -12490,11 +12500,6 @@ window.DATOS_LIGAS = {
    },
    "partidos": [
     [
-     "Coventry City",
-     "Ipswich Town",
-     "2026-12-01T20:00:00Z"
-    ],
-    [
      "Liverpool",
      "Sunderland",
      "2026-12-02T19:30:00Z"
@@ -12649,8 +12654,8 @@ window.DATOS_LIGAS = {
     "Atalanta": [
      2.14,
      2.14,
-     1.2,
-     1.8
+     1.33,
+     1.67
     ],
     "Bologna": [
      1.17,
@@ -12659,8 +12664,8 @@ window.DATOS_LIGAS = {
      0.86
     ],
     "Cagliari": [
-     0.6,
-     0.8,
+     0.5,
+     0.83,
      1.0,
      1.86
     ],
@@ -12708,15 +12713,15 @@ window.DATOS_LIGAS = {
     ],
     "Lecce": [
      1.0,
-     2.4,
+     2.33,
      1.0,
      1.86
     ],
     "Milan": [
      3.0,
      1.33,
-     1.67,
-     1.0
+     1.57,
+     0.86
     ],
     "Monza": [
      2.0,
@@ -12776,6 +12781,11 @@ window.DATOS_LIGAS = {
      ],
      [
       "El Hadji Cissé",
+      "DEL",
+      0
+     ],
+     [
+      "Fabio Pandolfi",
       "DEL",
       0
      ],
@@ -15812,16 +15822,6 @@ window.DATOS_LIGAS = {
     "Como 1907": "https://crests.football-data.org/7397.png"
    },
    "partidos": [
-    [
-     "Lecce",
-     "Atalanta",
-     "2026-11-30T17:30:00Z"
-    ],
-    [
-     "Cagliari",
-     "Milan",
-     "2026-11-30T19:45:00Z"
-    ],
     [
      "Bologna",
      "Roma",
