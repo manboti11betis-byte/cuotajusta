@@ -1,6 +1,6 @@
 // Este archivo lo actualiza automaticamente la GitHub Action.
 window.DATOS_LIGAS = {
- "actualizado": "2026-12-01",
+ "actualizado": "2026-12-03",
  "competiciones": {
   "Mundial 2026": {
    "codigo": "WC",
@@ -6615,12 +6615,12 @@ window.DATOS_LIGAS = {
     "Atleti": [
      2.0,
      0.83,
-     2.12,
-     0.88
+     2.0,
+     1.0
     ],
     "Barça": [
-     3.86,
-     1.29,
+     3.62,
+     1.25,
      4.14,
      1.0
     ],
@@ -6687,12 +6687,12 @@ window.DATOS_LIGAS = {
     "Real Madrid": [
      2.86,
      0.86,
-     2.0,
-     1.0
+     2.25,
+     0.88
     ],
     "Real Sociedad": [
-     1.43,
-     1.57,
+     1.25,
+     1.88,
      2.14,
      2.29
     ],
@@ -9442,16 +9442,6 @@ window.DATOS_LIGAS = {
    },
    "partidos": [
     [
-     "Real Sociedad",
-     "Real Madrid",
-     "2026-12-02T18:00:00Z"
-    ],
-    [
-     "Barça",
-     "Atleti",
-     "2026-12-02T20:30:00Z"
-    ],
-    [
      "Alavés",
      "Espanyol",
      "2026-12-04T20:00:00Z"
@@ -9566,56 +9556,56 @@ window.DATOS_LIGAS = {
     "Arsenal": [
      2.0,
      0.67,
-     1.17,
-     0.83
+     1.14,
+     0.86
     ],
     "Aston Villa": [
-     1.0,
-     1.17,
+     1.14,
+     1.14,
      1.67,
      2.0
     ],
     "Bournemouth": [
-     1.5,
-     0.67,
+     1.29,
+     0.57,
      1.83,
      1.83
     ],
     "Brentford": [
-     2.33,
-     0.5,
+     2.14,
+     0.57,
      1.67,
      1.33
     ],
     "Brighton Hove": [
      2.5,
      0.33,
-     1.83,
-     1.33
+     1.57,
+     1.14
     ],
     "Chelsea": [
-     2.33,
-     2.0,
+     2.29,
+     1.86,
      1.33,
      1.83
     ],
     "Coventry City": [
-     1.67,
-     1.83,
+     1.71,
+     1.57,
      0.5,
      2.17
     ],
     "Crystal Palace": [
      1.5,
      2.67,
-     0.83,
-     2.33
+     0.86,
+     2.29
     ],
     "Everton": [
      1.5,
      1.0,
-     0.67,
-     1.5
+     0.71,
+     1.57
     ],
     "Fulham": [
      1.33,
@@ -9624,44 +9614,44 @@ window.DATOS_LIGAS = {
      0.83
     ],
     "Hull City": [
-     1.5,
-     0.83,
+     1.43,
+     0.86,
      1.17,
      1.33
     ],
     "Ipswich Town": [
      1.33,
      1.5,
-     1.5,
-     2.5
+     1.29,
+     2.43
     ],
     "Leeds United": [
      1.67,
      0.5,
-     1.17,
-     1.0
+     1.0,
+     1.14
     ],
     "Liverpool": [
-     1.33,
+     1.43,
      1.0,
      1.83,
      0.83
     ],
     "Man City": [
      2.0,
-     1.33,
+     1.14,
      2.0,
      1.33
     ],
     "Man United": [
      1.67,
      2.5,
-     0.67,
+     0.71,
      2.0
     ],
     "Newcastle": [
-     1.33,
-     1.5,
+     1.43,
+     1.43,
      1.33,
      1.5
     ],
@@ -9669,13 +9659,13 @@ window.DATOS_LIGAS = {
      1.0,
      1.0,
      1.0,
-     1.83
+     1.71
     ],
     "Sunderland": [
      0.33,
      1.0,
      1.0,
-     2.17
+     2.14
     ],
     "Tottenham": [
      1.5,
@@ -12499,46 +12489,6 @@ window.DATOS_LIGAS = {
     "Coventry City": "https://crests.football-data.org/1076.png"
    },
    "partidos": [
-    [
-     "Liverpool",
-     "Sunderland",
-     "2026-12-02T19:30:00Z"
-    ],
-    [
-     "Hull City",
-     "Nottingham",
-     "2026-12-02T19:30:00Z"
-    ],
-    [
-     "Chelsea",
-     "Crystal Palace",
-     "2026-12-02T19:30:00Z"
-    ],
-    [
-     "Man City",
-     "Leeds United",
-     "2026-12-02T19:30:00Z"
-    ],
-    [
-     "Aston Villa",
-     "Everton",
-     "2026-12-02T20:15:00Z"
-    ],
-    [
-     "Brentford",
-     "Arsenal",
-     "2026-12-02T20:15:00Z"
-    ],
-    [
-     "Newcastle",
-     "Man United",
-     "2026-12-02T20:15:00Z"
-    ],
-    [
-     "Bournemouth",
-     "Brighton Hove",
-     "2026-12-02T20:15:00Z"
-    ],
     [
      "Tottenham",
      "Fulham",
