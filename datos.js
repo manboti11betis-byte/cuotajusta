@@ -1,6 +1,6 @@
 // Este archivo lo actualiza automaticamente la GitHub Action.
 window.DATOS_LIGAS = {
- "actualizado": "2026-12-03",
+ "actualizado": "2026-12-04",
  "competiciones": {
   "Mundial 2026": {
    "codigo": "WC",
@@ -7394,6 +7394,11 @@ window.DATOS_LIGAS = {
     ],
     "Getafe": [
      [
+      "Bafode Gassama",
+      "DEL",
+      0
+     ],
+     [
       "Borja Mayoral",
       "DEL",
       0
@@ -7420,6 +7425,11 @@ window.DATOS_LIGAS = {
      ],
      [
       "Juanmi",
+      "DEL",
+      0
+     ],
+     [
+      "Mady",
       "DEL",
       0
      ],
@@ -9610,8 +9620,8 @@ window.DATOS_LIGAS = {
     "Fulham": [
      1.33,
      1.67,
-     0.67,
-     0.83
+     0.71,
+     0.86
     ],
     "Hull City": [
      1.43,
@@ -9668,7 +9678,7 @@ window.DATOS_LIGAS = {
      2.14
     ],
     "Tottenham": [
-     1.5,
+     1.43,
      1.0,
      0.83,
      0.83
@@ -12489,11 +12499,6 @@ window.DATOS_LIGAS = {
     "Coventry City": "https://crests.football-data.org/1076.png"
    },
    "partidos": [
-    [
-     "Tottenham",
-     "Fulham",
-     "2026-12-03T20:00:00Z"
-    ],
     [
      "Chelsea",
      "Liverpool",
@@ -15871,6 +15876,16 @@ window.DATOS_LIGAS = {
      "Juventus",
      "Monza",
      "2026-12-14T19:45:00Z"
+    ],
+    [
+     "Frosinone",
+     "Lazio",
+     "2026-12-18T17:30:00Z"
+    ],
+    [
+     "Lecce",
+     "Inter",
+     "2026-12-18T19:45:00Z"
     ]
    ]
   },
@@ -18746,6 +18761,11 @@ window.DATOS_LIGAS = {
      "Bremen",
      "Leverkusen",
      "2026-12-13T18:30:00Z"
+    ],
+    [
+     "Bayern",
+     "Bremen",
+     "2026-12-18T19:30:00Z"
     ]
    ]
   },
