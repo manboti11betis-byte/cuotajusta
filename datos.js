@@ -1,6 +1,6 @@
 // Este archivo lo actualiza automaticamente la GitHub Action.
 window.DATOS_LIGAS = {
- "actualizado": "2026-12-06",
+ "actualizado": "2026-12-07",
  "competiciones": {
   "Mundial 2026": {
    "codigo": "WC",
@@ -6607,14 +6607,14 @@ window.DATOS_LIGAS = {
      1.71
     ],
     "Athletic": [
-     1.57,
-     0.86,
+     1.5,
+     0.88,
      1.33,
      1.5
     ],
     "Atleti": [
-     2.0,
-     0.83,
+     2.43,
+     1.57,
      2.0,
      1.0
     ],
@@ -6639,8 +6639,8 @@ window.DATOS_LIGAS = {
     "Elche": [
      0.86,
      2.43,
-     1.57,
-     1.0
+     1.38,
+     1.12
     ],
     "Espanyol": [
      0.86,
@@ -6649,8 +6649,8 @@ window.DATOS_LIGAS = {
      1.12
     ],
     "Getafe": [
-     1.14,
      1.0,
+     1.25,
      0.1,
      2.0
     ],
@@ -6667,8 +6667,8 @@ window.DATOS_LIGAS = {
      1.71
     ],
     "Osasuna": [
-     0.86,
-     0.57,
+     1.0,
+     0.5,
      1.14,
      2.86
     ],
@@ -6681,14 +6681,14 @@ window.DATOS_LIGAS = {
     "Real Betis": [
      1.71,
      1.29,
-     1.29,
-     1.14
+     1.88,
+     1.62
     ],
     "Real Madrid": [
      2.86,
      0.86,
-     2.25,
-     0.88
+     2.11,
+     0.89
     ],
     "Real Sociedad": [
      1.25,
@@ -6711,8 +6711,8 @@ window.DATOS_LIGAS = {
     "Valencia": [
      0.5,
      1.88,
-     1.0,
-     1.0
+     1.29,
+     0.86
     ],
     "Villarreal": [
      1.57,
@@ -9457,21 +9457,6 @@ window.DATOS_LIGAS = {
    },
    "partidos": [
     [
-     "Athletic",
-     "Real Madrid",
-     "2026-12-06T15:15:00Z"
-    ],
-    [
-     "Getafe",
-     "Valencia",
-     "2026-12-06T17:30:00Z"
-    ],
-    [
-     "Atleti",
-     "Real Betis",
-     "2026-12-06T20:00:00Z"
-    ],
-    [
      "Sevilla FC",
      "Málaga",
      "2026-12-07T20:00:00Z"
@@ -9575,6 +9560,11 @@ window.DATOS_LIGAS = {
      "Deportivo",
      "Real Madrid",
      "2026-12-20T20:00:00Z"
+    ],
+    [
+     "Athletic",
+     "Real Betis",
+     "2026-12-21T20:00:00Z"
     ]
    ]
   },
@@ -9586,8 +9576,8 @@ window.DATOS_LIGAS = {
     "Arsenal": [
      2.0,
      0.67,
-     1.14,
-     0.86
+     1.12,
+     0.88
     ],
     "Aston Villa": [
      1.38,
@@ -9632,16 +9622,16 @@ window.DATOS_LIGAS = {
      2.38
     ],
     "Everton": [
-     1.5,
-     1.0,
+     1.57,
+     1.14,
      0.71,
      1.57
     ],
     "Fulham": [
      1.33,
      1.67,
-     0.71,
-     0.86
+     0.88,
+     1.0
     ],
     "Hull City": [
      1.43,
@@ -9680,8 +9670,8 @@ window.DATOS_LIGAS = {
      2.0
     ],
     "Newcastle": [
-     1.43,
-     1.43,
+     1.25,
+     1.38,
      1.33,
      1.5
     ],
@@ -9695,10 +9685,10 @@ window.DATOS_LIGAS = {
      0.33,
      1.0,
      1.0,
-     2.14
+     1.88
     ],
     "Tottenham": [
-     1.43,
+     1.38,
      1.0,
      0.83,
      0.83
@@ -12525,21 +12515,6 @@ window.DATOS_LIGAS = {
    },
    "partidos": [
     [
-     "Newcastle",
-     "Sunderland",
-     "2026-12-06T14:00:00Z"
-    ],
-    [
-     "Everton",
-     "Fulham",
-     "2026-12-06T14:00:00Z"
-    ],
-    [
-     "Tottenham",
-     "Arsenal",
-     "2026-12-06T16:30:00Z"
-    ],
-    [
      "Ipswich Town",
      "Newcastle",
      "2026-12-12T15:00:00Z"
@@ -12633,6 +12608,11 @@ window.DATOS_LIGAS = {
      "Arsenal",
      "Man United",
      "2026-12-20T16:30:00Z"
+    ],
+    [
+     "Chelsea",
+     "Aston Villa",
+     "2026-12-21T20:00:00Z"
     ]
    ]
   },
@@ -12644,8 +12624,8 @@ window.DATOS_LIGAS = {
     "Atalanta": [
      2.14,
      2.14,
-     1.33,
-     1.67
+     1.43,
+     1.71
     ],
     "Bologna": [
      1.14,
@@ -12690,14 +12670,14 @@ window.DATOS_LIGAS = {
      2.0
     ],
     "Juventus": [
-     1.83,
-     0.67,
+     2.14,
+     0.57,
      1.14,
      1.57
     ],
     "Lazio": [
-     2.17,
-     0.83,
+     2.14,
+     1.0,
      2.43,
      0.71
     ],
@@ -12708,8 +12688,8 @@ window.DATOS_LIGAS = {
      1.62
     ],
     "Milan": [
-     3.0,
-     1.33,
+     2.71,
+     1.14,
      1.57,
      0.86
     ],
@@ -12728,8 +12708,8 @@ window.DATOS_LIGAS = {
     "Parma": [
      0.71,
      1.86,
-     0.83,
-     2.0
+     0.71,
+     1.86
     ],
     "Roma": [
      3.0,
@@ -12752,8 +12732,8 @@ window.DATOS_LIGAS = {
     "Udinese": [
      0.71,
      2.0,
-     1.5,
-     2.0
+     1.29,
+     2.29
     ],
     "Venezia FC": [
      0.71,
@@ -15813,26 +15793,6 @@ window.DATOS_LIGAS = {
    },
    "partidos": [
     [
-     "Genoa",
-     "Torino",
-     "2026-12-06T11:30:00Z"
-    ],
-    [
-     "Lazio",
-     "Atalanta",
-     "2026-12-06T14:00:00Z"
-    ],
-    [
-     "Juventus",
-     "Udinese",
-     "2026-12-06T17:00:00Z"
-    ],
-    [
-     "Milan",
-     "Parma",
-     "2026-12-06T19:45:00Z"
-    ],
-    [
      "Venezia FC",
      "Sassuolo",
      "2026-12-07T17:30:00Z"
@@ -15976,12 +15936,12 @@ window.DATOS_LIGAS = {
     "Dortmund": [
      1.83,
      0.83,
-     1.4,
-     0.8
+     1.33,
+     0.67
     ],
     "Elversberg": [
-     2.4,
-     1.8,
+     2.83,
+     1.83,
      0.83,
      2.5
     ],
@@ -16041,15 +16001,15 @@ window.DATOS_LIGAS = {
     ],
     "Schalke": [
      0.1,
-     0.6,
+     0.67,
      1.0,
      2.67
     ],
     "Stuttgart": [
      1.8,
      1.4,
-     1.33,
-     1.67
+     1.43,
+     2.14
     ],
     "Union Berlin": [
      1.14,
@@ -16375,11 +16335,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Eliesse Ben Seghir",
-      "DEL",
-      0
-     ],
-     [
       "Martin Terrier",
       "DEL",
       0
@@ -16400,11 +16355,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Ndjicoura Bomba",
-      "DEL",
-      0
-     ],
-     [
       "Patrik Schick",
       "DEL",
       0
@@ -16420,17 +16370,22 @@ window.DATOS_LIGAS = {
       0
      ],
      [
+      "Eliesse Ben Seghir",
+      "MED",
+      0
+     ],
+     [
       "Ibrahim Maza",
       "MED",
       0
      ],
      [
-      "Ignacio Fernández",
+      "Jonas Hofmann",
       "MED",
       0
      ],
      [
-      "Jonas Hofmann",
+      "Kenan Doganay",
       "MED",
       0
      ],
@@ -16445,13 +16400,13 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Naba Mensah",
+      "Robert Andrich",
       "MED",
       0
      ],
      [
-      "Robert Andrich",
-      "MED",
+      "Ben Hawighorst",
+      "DEF",
       0
      ],
      [
@@ -16461,6 +16416,11 @@ window.DATOS_LIGAS = {
      ],
      [
       "Facundo Medina",
+      "DEF",
+      0
+     ],
+     [
+      "Guela Doué",
       "DEF",
       0
      ],
@@ -16481,6 +16441,11 @@ window.DATOS_LIGAS = {
      ],
      [
       "Miguel Gutiérrez",
+      "DEF",
+      0
+     ],
+     [
+      "Nicolás Ezequiel Fernández",
       "DEF",
       0
      ],
@@ -18728,16 +18693,6 @@ window.DATOS_LIGAS = {
    },
    "partidos": [
     [
-     "Schalke",
-     "Dortmund",
-     "2026-12-06T14:30:00Z"
-    ],
-    [
-     "Elversberg",
-     "Stuttgart",
-     "2026-12-06T16:30:00Z"
-    ],
-    [
      "HSV",
      "Schalke",
      "2026-12-11T19:30:00Z"
@@ -18849,8 +18804,8 @@ window.DATOS_LIGAS = {
     "Brest": [
      1.83,
      1.0,
-     1.5,
-     1.0
+     1.71,
+     1.43
     ],
     "Le Havre": [
      0.57,
@@ -18877,8 +18832,8 @@ window.DATOS_LIGAS = {
      0.57
     ],
     "Marseille": [
-     2.5,
-     1.83,
+     2.29,
+     1.57,
      1.83,
      1.0
     ],
@@ -18891,13 +18846,13 @@ window.DATOS_LIGAS = {
     "Nice": [
      2.29,
      1.29,
-     1.0,
-     1.4
+     0.83,
+     1.33
     ],
     "Olympique Lyon": [
      2.17,
      1.0,
-     0.67,
+     0.86,
      1.0
     ],
     "PSG": [
@@ -18919,8 +18874,8 @@ window.DATOS_LIGAS = {
      1.67
     ],
     "Stade Rennais": [
-     2.33,
-     1.17,
+     2.57,
+     1.43,
      1.67,
      3.0
     ],
@@ -18937,7 +18892,7 @@ window.DATOS_LIGAS = {
      1.5
     ],
     "Troyes": [
-     1.33,
+     1.29,
      2.0,
      0.5,
      1.67
@@ -21442,16 +21397,6 @@ window.DATOS_LIGAS = {
     "Paris FC": "https://crests.football-data.org/1045.png"
    },
    "partidos": [
-    [
-     "Stade Rennais",
-     "Brest",
-     "2026-12-06T16:15:00Z"
-    ],
-    [
-     "Marseille",
-     "Nice",
-     "2026-12-06T19:45:00Z"
-    ],
     [
      "Auxerre",
      "Toulouse",
