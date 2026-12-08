@@ -1,6 +1,6 @@
 // Este archivo lo actualiza automaticamente la GitHub Action.
 window.DATOS_LIGAS = {
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-08",
  "competiciones": {
   "Mundial 2026": {
    "codigo": "WC",
@@ -6663,8 +6663,8 @@ window.DATOS_LIGAS = {
     "Málaga": [
      1.29,
      2.29,
-     0.43,
-     1.71
+     0.5,
+     2.25
     ],
     "Osasuna": [
      1.0,
@@ -6703,8 +6703,8 @@ window.DATOS_LIGAS = {
      2.86
     ],
     "Sevilla FC": [
-     1.14,
-     1.14,
+     1.75,
+     1.12,
      2.0,
      2.0
     ],
@@ -9456,11 +9456,6 @@ window.DATOS_LIGAS = {
     "Santander": "https://crests.football-data.org/5335.png"
    },
    "partidos": [
-    [
-     "Sevilla FC",
-     "Málaga",
-     "2026-12-07T20:00:00Z"
-    ],
     [
      "Rayo Vallecano",
      "Athletic",
@@ -12637,7 +12632,7 @@ window.DATOS_LIGAS = {
      0.5,
      0.83,
      1.0,
-     1.86
+     2.0
     ],
     "Como 1907": [
      1.67,
@@ -12646,8 +12641,8 @@ window.DATOS_LIGAS = {
      1.38
     ],
     "Fiorentina": [
-     1.17,
-     2.17,
+     1.43,
+     2.0,
      1.43,
      2.29
     ],
@@ -12721,7 +12716,7 @@ window.DATOS_LIGAS = {
      1.43,
      2.29,
      1.0,
-     2.5
+     2.43
     ],
     "Torino": [
      1.29,
@@ -12736,8 +12731,8 @@ window.DATOS_LIGAS = {
      2.29
     ],
     "Venezia FC": [
-     0.71,
-     1.57,
+     0.88,
+     1.5,
      0.5,
      2.33
     ]
@@ -12938,6 +12933,11 @@ window.DATOS_LIGAS = {
      ],
      [
       "Riccardo Sottil",
+      "DEL",
+      0
+     ],
+     [
+      "Robert-Daniel Corduneanu",
       "DEL",
       0
      ],
@@ -15793,16 +15793,6 @@ window.DATOS_LIGAS = {
    },
    "partidos": [
     [
-     "Venezia FC",
-     "Sassuolo",
-     "2026-12-07T17:30:00Z"
-    ],
-    [
-     "Fiorentina",
-     "Cagliari",
-     "2026-12-07T19:45:00Z"
-    ],
-    [
      "Udinese",
      "Frosinone",
      "2026-12-11T19:45:00Z"
@@ -16111,11 +16101,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Elias Bakatukanda",
-      "DEF",
-      0
-     ],
-     [
       "Gideon Mensah",
       "DEF",
       0
@@ -16127,11 +16112,6 @@ window.DATOS_LIGAS = {
      ],
      [
       "Joël Schmied",
-      "DEF",
-      0
-     ],
-     [
-      "Julian Pauli",
       "DEF",
       0
      ],
@@ -16253,11 +16233,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Arthur Chaves",
-      "DEF",
-      0
-     ],
-     [
       "Bernardo",
       "DEF",
       0
@@ -16330,7 +16305,7 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Dustin Buck",
+      "Eliesse Ben Seghir",
       "DEL",
       0
      ],
@@ -16355,6 +16330,11 @@ window.DATOS_LIGAS = {
       0
      ],
      [
+      "Ndjicoura Bomba",
+      "DEL",
+      0
+     ],
+     [
       "Patrik Schick",
       "DEL",
       0
@@ -16370,22 +16350,17 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Eliesse Ben Seghir",
-      "MED",
-      0
-     ],
-     [
       "Ibrahim Maza",
       "MED",
       0
      ],
      [
-      "Jonas Hofmann",
+      "Ignacio Fernández",
       "MED",
       0
      ],
      [
-      "Kenan Doganay",
+      "Jonas Hofmann",
       "MED",
       0
      ],
@@ -16402,11 +16377,6 @@ window.DATOS_LIGAS = {
      [
       "Robert Andrich",
       "MED",
-      0
-     ],
-     [
-      "Ben Hawighorst",
-      "DEF",
       0
      ],
      [
@@ -16441,11 +16411,6 @@ window.DATOS_LIGAS = {
      ],
      [
       "Miguel Gutiérrez",
-      "DEF",
-      0
-     ],
-     [
-      "Nicolás Ezequiel Fernández",
       "DEF",
       0
      ],
@@ -16513,6 +16478,11 @@ window.DATOS_LIGAS = {
      ],
      [
       "Felix Kalu Nmecha",
+      "MED",
+      0
+     ],
+     [
+      "Ioannis Konstantelias",
       "MED",
       0
      ],
@@ -16619,11 +16589,6 @@ window.DATOS_LIGAS = {
     ],
     "Bayern": [
      [
-      "David Podar-Stiube",
-      "DEL",
-      0
-     ],
-     [
       "Harry Kane",
       "DEL",
       1
@@ -16639,7 +16604,17 @@ window.DATOS_LIGAS = {
       1
      ],
      [
+      "Noah Codjo-Evora",
+      "DEL",
+      0
+     ],
+     [
       "Serge Gnabry",
+      "DEL",
+      0
+     ],
+     [
+      "Tim Binder",
       "DEL",
       0
      ],
@@ -16953,17 +16928,12 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Daniel Elfadli",
-      "DEF",
-      0
-     ],
-     [
       "David Wolfe",
       "DEF",
       0
      ],
      [
-      "Joel Agyekum",
+      "Jason-Dean Bissi Mouelle",
       "DEF",
       0
      ],
@@ -16974,6 +16944,11 @@ window.DATOS_LIGAS = {
      ],
      [
       "Louis Lemke",
+      "DEF",
+      0
+     ],
+     [
+      "Mario Vušković",
       "DEF",
       0
      ],
@@ -17030,11 +17005,6 @@ window.DATOS_LIGAS = {
     ],
     "Stuttgart": [
      [
-      "Badredine Bouanani",
-      "DEL",
-      0
-     ],
-     [
       "Chris Führich",
       "DEL",
       0
@@ -17060,7 +17030,7 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Jeremy",
+      "Justin Diehl",
       "DEL",
       0
      ],
@@ -17106,6 +17076,11 @@ window.DATOS_LIGAS = {
      ],
      [
       "Nikolas Nartey",
+      "MED",
+      0
+     ],
+     [
+      "Yanik Spalt",
       "MED",
       0
      ],
@@ -17187,11 +17162,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Dawid Kownacki",
-      "DEL",
-      0
-     ],
-     [
       "Eren Dinkci",
       "DEL",
       0
@@ -17252,6 +17222,11 @@ window.DATOS_LIGAS = {
       0
      ],
      [
+      "Mitchell Weiser",
+      "MED",
+      0
+     ],
+     [
       "Senne Lynen",
       "MED",
       0
@@ -17282,22 +17257,12 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Julián Malatini",
-      "DEF",
-      0
-     ],
-     [
       "Marco Friedl",
       "DEF",
       0
      ],
      [
       "Mick Schmetgens",
-      "DEF",
-      0
-     ],
-     [
-      "Mitchell Weiser",
       "DEF",
       0
      ],
@@ -17323,6 +17288,11 @@ window.DATOS_LIGAS = {
      ],
      [
       "Alexander Schlager",
+      "POR",
+      0
+     ],
+     [
+      "Karl Jakob Hein",
       "POR",
       0
      ],
@@ -17374,11 +17344,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Hyun-seok Hong",
-      "MED",
-      0
-     ],
-     [
       "Kaishu Sano",
       "MED",
       0
@@ -17390,11 +17355,6 @@ window.DATOS_LIGAS = {
      ],
      [
       "Lennart Maloney",
-      "MED",
-      0
-     ],
-     [
-      "Marco Richter",
       "MED",
       0
      ],
@@ -17449,6 +17409,11 @@ window.DATOS_LIGAS = {
       0
      ],
      [
+      "Rael Nakuzola",
+      "DEF",
+      0
+     ],
+     [
       "Silvan Widmer",
       "DEF",
       0
@@ -17481,22 +17446,12 @@ window.DATOS_LIGAS = {
     ],
     "Augsburg": [
      [
-      "Arijon Ibrahimovic",
-      "DEL",
-      0
-     ],
-     [
       "Faik Sakar",
       "DEL",
       1
      ],
      [
       "Michael Gregoritsch",
-      "DEL",
-      0
-     ],
-     [
-      "Nathanael Mbuku",
       "DEL",
       0
      ],
@@ -17526,6 +17481,11 @@ window.DATOS_LIGAS = {
       0
      ],
      [
+      "Arijon Ibrahimovic",
+      "MED",
+      0
+     ],
+     [
       "Fabian Rieder",
       "MED",
       0
@@ -17536,7 +17496,7 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Kristijan Jakić",
+      "Loris Husic",
       "MED",
       0
      ],
@@ -17805,11 +17765,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Tomáš Čvančara",
-      "DEL",
-      0
-     ],
-     [
       "Enzo Leopold",
       "MED",
       0
@@ -17947,11 +17902,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Niko Iličević",
-      "DEL",
-      0
-     ],
-     [
       "Ritsu Doan",
       "DEL",
       0
@@ -17982,6 +17932,11 @@ window.DATOS_LIGAS = {
       0
      ],
      [
+      "Niko Iličević",
+      "MED",
+      0
+     ],
+     [
       "Noel Aseko Nkili",
       "MED",
       0
@@ -17998,6 +17953,11 @@ window.DATOS_LIGAS = {
      ],
      [
       "Elias Baum",
+      "DEF",
+      0
+     ],
+     [
+      "Jeremiaha Maluze",
       "DEF",
       0
      ],
@@ -18286,6 +18246,11 @@ window.DATOS_LIGAS = {
       0
      ],
      [
+      "Ruben Müller",
+      "MED",
+      0
+     ],
+     [
       "Santiago Castaneda",
       "MED",
       0
@@ -18336,11 +18301,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Ruben Müller",
-      "DEF",
-      0
-     ],
-     [
       "Tjark Scheller",
       "DEF",
       0
@@ -18374,11 +18334,6 @@ window.DATOS_LIGAS = {
      ],
      [
       "David Mokwa Ntusu",
-      "DEL",
-      0
-     ],
-     [
-      "Jason Ceka",
       "DEL",
       0
      ],
@@ -18540,27 +18495,12 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Suleman Sani",
-      "DEL",
-      0
-     ],
-     [
       "Tidiam Gomis",
       "DEL",
       0
      ],
      [
-      "Toni Langsteiner",
-      "DEL",
-      0
-     ],
-     [
       "Andrija Maksimović",
-      "MED",
-      0
-     ],
-     [
-      "Arthur Vermeeren",
       "MED",
       0
      ],
