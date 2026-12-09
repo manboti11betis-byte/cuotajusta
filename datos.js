@@ -1,6 +1,6 @@
 // Este archivo lo actualiza automaticamente la GitHub Action.
 window.DATOS_LIGAS = {
- "actualizado": "2026-12-08",
+ "actualizado": "2026-12-09",
  "competiciones": {
   "Mundial 2026": {
    "codigo": "WC",
@@ -6724,16 +6724,6 @@ window.DATOS_LIGAS = {
    "plantillas": {
     "Athletic": [
      [
-      "Beñat Larrea",
-      "DEL",
-      0
-     ],
-     [
-      "Christian Imga",
-      "DEL",
-      0
-     ],
-     [
       "Gorka Guruzeta",
       "DEL",
       0
@@ -6834,6 +6824,11 @@ window.DATOS_LIGAS = {
       0
      ],
      [
+      "Johaneko Louis-Jean",
+      "DEF",
+      0
+     ],
+     [
       "Unai Egiluz",
       "DEF",
       0
@@ -6881,11 +6876,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Carlos Martin",
-      "DEL",
-      0
-     ],
-     [
       "Giuliano Simeone",
       "DEL",
       0
@@ -6922,6 +6912,11 @@ window.DATOS_LIGAS = {
      ],
      [
       "Obed Vargas",
+      "MED",
+      0
+     ],
+     [
+      "Pablo Barrios",
       "MED",
       0
      ],
@@ -7003,11 +6998,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Mikel Bermejo",
-      "DEL",
-      0
-     ],
-     [
       "Raúl",
       "DEL",
       0
@@ -7053,6 +7043,11 @@ window.DATOS_LIGAS = {
       0
      ],
      [
+      "Mauro Echegoyen",
+      "MED",
+      0
+     ],
+     [
       "Moi Gómez",
       "MED",
       0
@@ -7093,6 +7088,11 @@ window.DATOS_LIGAS = {
       0
      ],
      [
+      "Unai Santos",
+      "DEF",
+      0
+     ],
+     [
       "Valentin Rosier",
       "DEF",
       0
@@ -7110,6 +7110,16 @@ window.DATOS_LIGAS = {
     ],
     "Espanyol": [
      [
+      "Alejandro Santiago",
+      "DEL",
+      0
+     ],
+     [
+      "Bryan Zaragoza",
+      "DEL",
+      0
+     ],
+     [
       "Javi Puado",
       "DEL",
       0
@@ -7125,17 +7135,7 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Makar Kotovshchikov",
-      "DEL",
-      0
-     ],
-     [
       "Marcos Fernández",
-      "DEL",
-      0
-     ],
-     [
-      "Muñeco",
       "DEL",
       0
      ],
@@ -7155,11 +7155,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Víctor Mullerat",
-      "DEL",
-      0
-     ],
-     [
       "Edu Expósito",
       "MED",
       0
@@ -7171,6 +7166,11 @@ window.DATOS_LIGAS = {
      ],
      [
       "Pol Lozano",
+      "MED",
+      0
+     ],
+     [
+      "Rafael Bauzà",
       "MED",
       0
      ],
@@ -7196,6 +7196,11 @@ window.DATOS_LIGAS = {
      ],
      [
       "Leandro Cabrera",
+      "DEF",
+      0
+     ],
+     [
+      "Omar El Hilali",
       "DEF",
       0
      ],
@@ -7237,22 +7242,12 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Ebrima Tunkara",
-      "DEL",
-      0
-     ],
-     [
       "Gabriel Jesus",
       "DEL",
       0
      ],
      [
       "Hamza Abdelkarim",
-      "DEL",
-      0
-     ],
-     [
-      "Iker Rodríguez",
       "DEL",
       0
      ],
@@ -7272,27 +7267,12 @@ window.DATOS_LIGAS = {
       1
      ],
      [
-      "Orian Goren",
-      "DEL",
-      0
-     ],
-     [
       "Raphinha",
       "DEL",
       1
      ],
      [
       "Roony Bardghji",
-      "DEL",
-      0
-     ],
-     [
-      "Álex Campos",
-      "DEL",
-      0
-     ],
-     [
-      "Òscar Gistau",
       "DEL",
       0
      ],
@@ -7394,11 +7374,6 @@ window.DATOS_LIGAS = {
     ],
     "Getafe": [
      [
-      "Bafode Gassama",
-      "DEL",
-      0
-     ],
-     [
       "Borja Mayoral",
       "DEL",
       0
@@ -7414,11 +7389,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Ibra Danfakha",
-      "DEL",
-      0
-     ],
-     [
       "Ivan Azón",
       "DEL",
       0
@@ -7429,13 +7399,13 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Mady",
+      "Martin Satriano",
       "DEL",
       0
      ],
      [
-      "Martin Satriano",
-      "DEL",
+      "Alberto Risco",
+      "MED",
       0
      ],
      [
@@ -7464,11 +7434,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Yvan Neyou",
-      "MED",
-      0
-     ],
-     [
       "Abdelkabir Abqar",
       "DEF",
       0
@@ -7480,6 +7445,11 @@ window.DATOS_LIGAS = {
      ],
      [
       "Dakonam Djené",
+      "DEF",
+      0
+     ],
+     [
+      "Dani Carvajal",
       "DEF",
       0
      ],
@@ -7688,11 +7658,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Ilya Voloshyn",
-      "DEL",
-      0
-     ],
-     [
       "Kylian Mbappé",
       "DEL",
       1
@@ -7734,11 +7699,6 @@ window.DATOS_LIGAS = {
      ],
      [
       "Federico Valverde",
-      "MED",
-      0
-     ],
-     [
-      "Jorge Cestero",
       "MED",
       0
      ],
@@ -7830,11 +7790,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Isi Palazón",
-      "DEL",
-      0
-     ],
-     [
       "Jorge de Frutos",
       "DEL",
       0
@@ -7860,6 +7815,11 @@ window.DATOS_LIGAS = {
       0
      ],
      [
+      "Isi Palazón",
+      "MED",
+      0
+     ],
+     [
       "Pathé Ciss",
       "MED",
       0
@@ -7871,6 +7831,11 @@ window.DATOS_LIGAS = {
      ],
      [
       "Randy Ntekja",
+      "MED",
+      0
+     ],
+     [
+      "Rayane Belaid",
       "MED",
       0
      ],
@@ -7943,19 +7908,9 @@ window.DATOS_LIGAS = {
       "Emil Audero",
       "POR",
       0
-     ],
-     [
-      "Morro",
-      "POR",
-      0
      ]
     ],
     "Levante": [
-     [
-      "Aldiyar Nurgali",
-      "DEL",
-      0
-     ],
      [
       "Iván Romero",
       "DEL",
@@ -7994,11 +7949,6 @@ window.DATOS_LIGAS = {
      [
       "Yanis Musuayi",
       "DEL",
-      0
-     ],
-     [
-      "Carlos Álvarez",
-      "MED",
       0
      ],
      [
@@ -8072,22 +8022,12 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Xavi Grande",
-      "DEF",
-      0
-     ],
-     [
       "Maty Ryan",
       "POR",
       0
      ],
      [
       "Pablo Cuñat",
-      "POR",
-      0
-     ],
-     [
-      "Álex Primo",
       "POR",
       0
      ]
@@ -8110,6 +8050,11 @@ window.DATOS_LIGAS = {
      ],
      [
       "Cucho Hernández",
+      "DEL",
+      0
+     ],
+     [
+      "José Antonio Morante",
       "DEL",
       0
      ],
@@ -8221,6 +8166,11 @@ window.DATOS_LIGAS = {
     ],
     "Real Sociedad": [
      [
+      "Alex Marchal",
+      "DEL",
+      0
+     ],
+     [
       "Ander Barrenetxea",
       "DEL",
       0
@@ -8316,6 +8266,11 @@ window.DATOS_LIGAS = {
       0
      ],
      [
+      "Luken Beitia",
+      "DEF",
+      0
+     ],
+     [
       "Mamadou Sarr",
       "DEF",
       0
@@ -8373,7 +8328,7 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Sergio Barrera",
+      "Nízar El Jmili",
       "DEL",
       0
      ],
@@ -8470,12 +8425,22 @@ window.DATOS_LIGAS = {
     ],
     "Valencia": [
      [
+      "Aimar Blázquez",
+      "DEL",
+      0
+     ],
+     [
       "Arnaut Danjuma",
       "DEL",
       0
      ],
      [
       "Dani Raba",
+      "DEL",
+      0
+     ],
+     [
+      "David Otorbi",
       "DEL",
       0
      ],
@@ -8495,11 +8460,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Rodrigo Gamón",
-      "DEL",
-      0
-     ],
-     [
       "Ryunosuke Sato",
       "DEL",
       0
@@ -8512,6 +8472,11 @@ window.DATOS_LIGAS = {
      [
       "Umar Sadiq",
       "DEL",
+      0
+     ],
+     [
+      "Aaron Mayol",
+      "MED",
       0
      ],
      [
@@ -8622,11 +8587,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Ibón Martínez",
-      "DEL",
-      0
-     ],
-     [
       "Lucas Boyé",
       "DEL",
       0
@@ -8692,11 +8652,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Tomas Mendes",
-      "MED",
-      0
-     ],
-     [
       "Facundo Garcés",
       "DEF",
       0
@@ -8723,6 +8678,11 @@ window.DATOS_LIGAS = {
      ],
      [
       "Ville Koski",
+      "DEF",
+      0
+     ],
+     [
+      "Xanet Oláiz",
       "DEF",
       0
      ],
@@ -8785,16 +8745,6 @@ window.DATOS_LIGAS = {
      ],
      [
       "Lucas Cepeda",
-      "DEL",
-      0
-     ],
-     [
-      "Mínguez",
-      "DEL",
-      0
-     ],
-     [
-      "Ruben Sanchez",
       "DEL",
       0
      ],
@@ -8874,6 +8824,11 @@ window.DATOS_LIGAS = {
       0
      ],
      [
+      "Ruben Sanchez",
+      "DEF",
+      0
+     ],
+     [
       "Víctor Chust",
       "DEF",
       0
@@ -8937,6 +8892,11 @@ window.DATOS_LIGAS = {
      ],
      [
       "Aleix Febas",
+      "MED",
+      0
+     ],
+     [
+      "Hugo Burcio",
       "MED",
       0
      ],
@@ -9018,11 +8978,6 @@ window.DATOS_LIGAS = {
     ],
     "Sevilla FC": [
      [
-      "Adrián Pérez",
-      "DEL",
-      0
-     ],
-     [
       "Alfonso González",
       "DEL",
       0
@@ -9043,17 +8998,7 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Jesús Morales",
-      "DEL",
-      0
-     ],
-     [
       "Lucas Stassin",
-      "DEL",
-      0
-     ],
-     [
-      "Marc Scuri",
       "DEL",
       0
      ],
@@ -9074,11 +9019,6 @@ window.DATOS_LIGAS = {
      ],
      [
       "Ruben Vargas",
-      "DEL",
-      0
-     ],
-     [
-      "Tamiou Kpebane",
       "DEL",
       0
      ],
@@ -9240,11 +9180,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Teun Gijselhart",
-      "MED",
-      0
-     ],
-     [
       "Adrià Altimira",
       "DEF",
       0
@@ -9342,6 +9277,11 @@ window.DATOS_LIGAS = {
       0
      ],
      [
+      "Pablo García",
+      "DEL",
+      0
+     ],
+     [
       "Yassir Zabiri",
       "DEL",
       0
@@ -9393,11 +9333,6 @@ window.DATOS_LIGAS = {
      ],
      [
       "José Manuel",
-      "DEF",
-      0
-     ],
-     [
-      "Pablo García",
       "DEF",
       0
      ],
@@ -9456,11 +9391,6 @@ window.DATOS_LIGAS = {
     "Santander": "https://crests.football-data.org/5335.png"
    },
    "partidos": [
-    [
-     "Rayo Vallecano",
-     "Athletic",
-     "2026-12-09T19:00:00Z"
-    ],
     [
      "Elche",
      "Sevilla FC",
@@ -12745,37 +12675,12 @@ window.DATOS_LIGAS = {
       1
      ],
      [
-      "El Hadji Cissé",
-      "DEL",
-      0
-     ],
-     [
-      "Fabio Pandolfi",
-      "DEL",
-      0
-     ],
-     [
       "Francesco Camarda",
       "DEL",
       0
      ],
      [
       "Gonçalo Ramos",
-      "DEL",
-      0
-     ],
-     [
-      "Lorenzo Ossola",
-      "DEL",
-      0
-     ],
-     [
-      "Luca Menon",
-      "DEL",
-      0
-     ],
-     [
-      "Nirash Perera",
       "DEL",
       0
      ],
@@ -12885,6 +12790,11 @@ window.DATOS_LIGAS = {
       0
      ],
      [
+      "Valeri Vladimirov",
+      "DEF",
+      0
+     ],
+     [
       "Lorenzo Torriani",
       "POR",
       0
@@ -12912,11 +12822,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Dennis Beldenti",
-      "DEL",
-      0
-     ],
-     [
       "Franco Mastantuono",
       "DEL",
       0
@@ -12937,18 +12842,8 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Robert-Daniel Corduneanu",
-      "DEL",
-      0
-     ],
-     [
       "Wilfried Gnonto",
       "DEL",
-      0
-     ],
-     [
-      "Antonín Barák",
-      "MED",
       0
      ],
      [
@@ -13039,7 +12934,7 @@ window.DATOS_LIGAS = {
     ],
     "Roma": [
      [
-      "Alessandro Di Nunzio",
+      "Antonio Arena",
       "DEL",
       0
      ],
@@ -13092,11 +12987,6 @@ window.DATOS_LIGAS = {
       "Rodrigo Mora",
       "MED",
       0
-     ],
-     [
-      "Anass Salah-Eddine",
-      "DEF",
-      1
      ],
      [
       "Daniele Ghilardi",
@@ -13201,11 +13091,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Davide Zappacosta",
-      "MED",
-      0
-     ],
-     [
       "Eljif Elmas",
       "MED",
       0
@@ -13226,11 +13111,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Lorenzo Bernasconi",
-      "MED",
-      0
-     ],
-     [
       "Mario Pašalić",
       "MED",
       0
@@ -13241,13 +13121,13 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Raoul Bellanova",
+      "Éderson",
       "MED",
       0
      ],
      [
-      "Éderson",
-      "MED",
+      "Davide Zappacosta",
+      "DEF",
       0
      ],
      [
@@ -13261,7 +13141,22 @@ window.DATOS_LIGAS = {
       1
      ],
      [
+      "Lorenzo Bernasconi",
+      "DEF",
+      0
+     ],
+     [
       "Odilon Kossounou",
+      "DEF",
+      0
+     ],
+     [
+      "Raoul Bellanova",
+      "DEF",
+      0
+     ],
+     [
+      "Relja Obrić",
       "DEF",
       0
      ],
@@ -13282,11 +13177,6 @@ window.DATOS_LIGAS = {
      ],
      [
       "Marco Sportiello",
-      "POR",
-      0
-     ],
-     [
-      "Mattia Sonzogni",
       "POR",
       0
      ],
@@ -13313,12 +13203,7 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Jesper Karlsson",
-      "DEL",
-      0
-     ],
-     [
-      "Kwesi Badori",
+      "Nicolò Cambiaghi",
       "DEL",
       0
      ],
@@ -13344,6 +13229,11 @@ window.DATOS_LIGAS = {
      ],
      [
       "Lewis Ferguson",
+      "MED",
+      0
+     ],
+     [
+      "Marco Libra",
       "MED",
       0
      ],
@@ -13398,6 +13288,11 @@ window.DATOS_LIGAS = {
       0
      ],
      [
+      "Matteo Darmian",
+      "DEF",
+      0
+     ],
+     [
       "Nadir Zortea",
       "DEF",
       0
@@ -13440,17 +13335,7 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Gennaro Borrelli",
-      "DEL",
-      0
-     ],
-     [
       "Kevin Carlos",
-      "DEL",
-      0
-     ],
-     [
-      "Kingstone Mutandwa",
       "DEL",
       0
      ],
@@ -13520,11 +13405,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Nicola Grandu",
-      "MED",
-      0
-     ],
-     [
       "Roberto Gagliardini",
       "MED",
       0
@@ -13546,6 +13426,11 @@ window.DATOS_LIGAS = {
      ],
      [
       "Juan Martín Rodriguez",
+      "DEF",
+      0
+     ],
+     [
+      "Nicola Grandu",
       "DEF",
       0
      ],
@@ -13597,11 +13482,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Hamed Traoré",
-      "DEL",
-      0
-     ],
-     [
       "Junior Messias",
       "DEL",
       1
@@ -13622,6 +13502,11 @@ window.DATOS_LIGAS = {
       0
      ],
      [
+      "Stephan El Shaarawy",
+      "DEL",
+      0
+     ],
+     [
       "Vitor Oliveira",
       "DEL",
       0
@@ -13638,6 +13523,11 @@ window.DATOS_LIGAS = {
      ],
      [
       "Ethan Meichtry",
+      "MED",
+      0
+     ],
+     [
+      "Hamed Traoré",
       "MED",
       0
      ],
@@ -13682,7 +13572,17 @@ window.DATOS_LIGAS = {
       0
      ],
      [
+      "Kingsley Ehizibue",
+      "DEF",
+      0
+     ],
+     [
       "Leo Østigård",
+      "DEF",
+      0
+     ],
+     [
+      "Lukas Klisys",
       "DEF",
       0
      ],
@@ -13723,6 +13623,11 @@ window.DATOS_LIGAS = {
      ],
      [
       "Justin Bijlow",
+      "POR",
+      0
+     ],
+     [
+      "Rendijs Mihelsons",
       "POR",
       0
      ]
@@ -13989,6 +13894,11 @@ window.DATOS_LIGAS = {
       "Kamil Grabara",
       "POR",
       0
+     ],
+     [
+      "Neto",
+      "POR",
+      0
      ]
     ],
     "Lazio": [
@@ -14078,17 +13988,17 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Alessio Romagnoli",
-      "DEF",
-      0
-     ],
-     [
       "Alfonso Pedraza",
       "DEF",
       0
      ],
      [
       "Danilho Doekhi",
+      "DEF",
+      0
+     ],
+     [
+      "Diogo Leite",
       "DEF",
       0
      ],
@@ -14128,7 +14038,7 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Patric",
+      "Ricardo Bordon",
       "DEF",
       0
      ],
@@ -14160,11 +14070,6 @@ window.DATOS_LIGAS = {
     ],
     "Parma": [
      [
-      "Djibril Diallo",
-      "DEL",
-      0
-     ],
-     [
       "El Bilal Touré",
       "DEL",
       0
@@ -14183,6 +14088,11 @@ window.DATOS_LIGAS = {
       "Nesta Elphege",
       "DEL",
       0
+     ],
+     [
+      "Ousmane Diallo",
+      "DEL",
+      1
      ],
      [
       "Pontus Almqvist",
@@ -14230,6 +14140,11 @@ window.DATOS_LIGAS = {
       0
      ],
      [
+      "Vincent Sierro",
+      "MED",
+      0
+     ],
+     [
       "Abdoulaye N'Diaye",
       "DEF",
       0
@@ -14270,11 +14185,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Ousmane Diallo",
-      "DEF",
-      1
-     ],
-     [
       "Sascha Britschgi",
       "DEF",
       0
@@ -14302,22 +14212,7 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Andrea Chiummariello",
-      "DEL",
-      0
-     ],
-     [
-      "Claudio Lieto",
-      "DEL",
-      0
-     ],
-     [
       "David Neres",
-      "DEL",
-      0
-     ],
-     [
-      "Dinis Rodrigues",
       "DEL",
       0
      ],
@@ -14333,11 +14228,6 @@ window.DATOS_LIGAS = {
      ],
      [
       "Matteo Politano",
-      "DEL",
-      0
-     ],
-     [
-      "Nikita Melnyk",
       "DEL",
       0
      ],
@@ -14484,11 +14374,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "David Pejičić",
-      "MED",
-      0
-     ],
-     [
       "Giorgi Chakvetadze",
       "MED",
       0
@@ -14544,6 +14429,11 @@ window.DATOS_LIGAS = {
       0
      ],
      [
+      "David Alaba",
+      "DEF",
+      0
+     ],
+     [
       "Enzo Ebosse",
       "DEF",
       0
@@ -14589,11 +14479,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Edoardo Piana",
-      "POR",
-      0
-     ],
-     [
       "Maduka Okoye",
       "POR",
       0
@@ -14631,12 +14516,12 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Mohamed Malang Touré",
-      "DEL",
+      "Alfred Duncan",
+      "MED",
       0
      ],
      [
-      "Alfred Duncan",
+      "Antoine Hainaut",
       "MED",
       0
      ],
@@ -14666,7 +14551,12 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Saad El Haddad",
+      "Richie Sagrado",
+      "MED",
+      0
+     ],
+     [
+      "Ridgeciano Haps",
       "MED",
       0
      ],
@@ -14677,6 +14567,11 @@ window.DATOS_LIGAS = {
      ],
      [
       "Simone Panada",
+      "MED",
+      0
+     ],
+     [
+      "Thierry Correia",
       "MED",
       0
      ],
@@ -14701,22 +14596,12 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Antoine Hainaut",
-      "DEF",
-      0
-     ],
-     [
       "Armel Bella Kotchap",
       "DEF",
       0
      ],
      [
       "Bartol Franjić",
-      "DEF",
-      0
-     ],
-     [
-      "Calixte Ligue",
       "DEF",
       0
      ],
@@ -14751,22 +14636,7 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Richie Sagrado",
-      "DEF",
-      0
-     ],
-     [
-      "Ridgeciano Haps",
-      "DEF",
-      0
-     ],
-     [
       "Rufai Mohammed",
-      "DEF",
-      0
-     ],
-     [
-      "Thierry Correia",
       "DEF",
       0
      ],
@@ -14793,7 +14663,7 @@ window.DATOS_LIGAS = {
     ],
     "Frosinone": [
      [
-      "Alejandro Cichero",
+      "Alessio Zerbin",
       "DEL",
       0
      ],
@@ -14828,11 +14698,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Alessio Zerbin",
-      "MED",
-      0
-     ],
-     [
       "Anouar El Azzouzi",
       "MED",
       0
@@ -14854,11 +14719,6 @@ window.DATOS_LIGAS = {
      ],
      [
       "Giacomo Calò",
-      "MED",
-      0
-     ],
-     [
-      "Ilias Koutsoupias",
       "MED",
       0
      ],
@@ -14933,11 +14793,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Eldin Lolic",
-      "POR",
-      0
-     ],
-     [
       "Lorenzo Palmisani",
       "POR",
       0
@@ -14961,6 +14816,11 @@ window.DATOS_LIGAS = {
      ],
      [
       "Benjamín Domínguez",
+      "DEL",
+      0
+     ],
+     [
+      "Cristian Volpato",
       "DEL",
       0
      ],
@@ -15030,11 +14890,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Simone Cinquegrano",
-      "MED",
-      0
-     ],
-     [
       "Vasilije Adzic",
       "MED",
       0
@@ -15065,11 +14920,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Giorgio Vezzosi",
-      "DEF",
-      0
-     ],
-     [
       "Ignace Van Der Brempt",
       "DEF",
       0
@@ -15095,6 +14945,11 @@ window.DATOS_LIGAS = {
       0
      ],
      [
+      "Simone Cinquegrano",
+      "DEF",
+      0
+     ],
+     [
       "Yeferson Paz",
       "DEF",
       0
@@ -15106,11 +14961,6 @@ window.DATOS_LIGAS = {
      ],
      [
       "Giacomo Satalino",
-      "POR",
-      0
-     ],
-     [
-      "Lorenzo Nyarko",
       "POR",
       0
      ],
@@ -15177,11 +15027,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Faustino Anjorin",
-      "MED",
-      0
-     ],
-     [
       "Gaetano Oristanio",
       "MED",
       0
@@ -15242,13 +15087,13 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Saúl Coco",
+      "Ricardo Rodriguez",
       "DEF",
       0
      ],
      [
-      "Alberto Paleari",
-      "POR",
+      "Saúl Coco",
+      "DEF",
       0
      ],
      [
@@ -15274,22 +15119,12 @@ window.DATOS_LIGAS = {
     ],
     "Lecce": [
      [
-      "Hjalte Laerke",
-      "DEL",
-      0
-     ],
-     [
       "Joel Monteiro",
       "DEL",
       0
      ],
      [
       "Konan N'Dri",
-      "DEL",
-      0
-     ],
-     [
-      "Miloš Jović",
       "DEL",
       0
      ],
@@ -15415,11 +15250,6 @@ window.DATOS_LIGAS = {
      ],
      [
       "Tiago Gabriel",
-      "DEF",
-      0
-     ],
-     [
-      "Vernon Addo",
       "DEF",
       0
      ],
@@ -15613,16 +15443,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Cristian Mazzara",
-      "DEL",
-      0
-     ],
-     [
-      "Federico Grilli",
-      "DEL",
-      0
-     ],
-     [
       "Jayden Addai",
       "DEL",
       0
@@ -15633,32 +15453,12 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Kevin Fustini",
-      "DEL",
-      0
-     ],
-     [
-      "Lorenzo Ginelli",
-      "DEL",
-      0
-     ],
-     [
       "Moise Kean",
       "DEL",
       0
      ],
      [
-      "Suliman Mustapha",
-      "DEL",
-      0
-     ],
-     [
       "Adrian Lahdo",
-      "MED",
-      0
-     ],
-     [
-      "Luca Mazzitelli",
       "MED",
       0
      ],
