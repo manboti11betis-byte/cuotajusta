@@ -1,6 +1,6 @@
 // Este archivo lo actualiza automaticamente la GitHub Action.
 window.DATOS_LIGAS = {
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-10",
  "competiciones": {
   "Mundial 2026": {
    "codigo": "WC",
@@ -6609,8 +6609,8 @@ window.DATOS_LIGAS = {
     "Athletic": [
      1.5,
      0.88,
-     1.33,
-     1.5
+     1.86,
+     1.29
     ],
     "Atleti": [
      2.43,
@@ -6673,8 +6673,8 @@ window.DATOS_LIGAS = {
      2.86
     ],
     "Rayo Vallecano": [
-     1.57,
-     1.29,
+     1.38,
+     1.75,
      1.0,
      2.0
     ],
@@ -10836,6 +10836,11 @@ window.DATOS_LIGAS = {
     "Sunderland": [
      [
       "Abdoullah Ba",
+      "DEL",
+      0
+     ],
+     [
+      "Archie Lightfoot",
       "DEL",
       0
      ],
