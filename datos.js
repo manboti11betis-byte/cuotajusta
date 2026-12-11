@@ -1,6 +1,6 @@
 // Este archivo lo actualiza automaticamente la GitHub Action.
 window.DATOS_LIGAS = {
- "actualizado": "2026-12-10",
+ "actualizado": "2026-12-11",
  "competiciones": {
   "Mundial 2026": {
    "codigo": "WC",
@@ -15598,11 +15598,6 @@ window.DATOS_LIGAS = {
    },
    "partidos": [
     [
-     "Udinese",
-     "Frosinone",
-     "2026-12-11T19:45:00Z"
-    ],
-    [
      "Cagliari",
      "Venezia FC",
      "2026-12-12T14:00:00Z"
@@ -15753,8 +15748,8 @@ window.DATOS_LIGAS = {
      1.0
     ],
     "HSV": [
-     1.2,
-     1.4,
+     1.17,
+     1.67,
      0.86,
      2.57
     ],
@@ -15797,8 +15792,8 @@ window.DATOS_LIGAS = {
     "Schalke": [
      0.1,
      0.67,
-     1.0,
-     2.67
+     1.29,
+     2.43
     ],
     "Stuttgart": [
      1.8,
@@ -18438,11 +18433,6 @@ window.DATOS_LIGAS = {
    },
    "partidos": [
     [
-     "HSV",
-     "Schalke",
-     "2026-12-11T19:30:00Z"
-    ],
-    [
      "SC Paderborn",
      "Elversberg",
      "2026-12-12T14:30:00Z"
@@ -18541,8 +18531,8 @@ window.DATOS_LIGAS = {
      2.33
     ],
     "Auxerre": [
-     0.83,
-     1.33,
+     0.86,
+     1.29,
      1.43,
      2.86
     ],
@@ -18633,8 +18623,8 @@ window.DATOS_LIGAS = {
     "Toulouse": [
      1.29,
      1.43,
-     1.67,
-     1.5
+     1.57,
+     1.43
     ],
     "Troyes": [
      1.29,
