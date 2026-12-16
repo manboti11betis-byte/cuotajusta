@@ -1,6 +1,6 @@
 // Este archivo lo actualiza automaticamente la GitHub Action.
 window.DATOS_LIGAS = {
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-16",
  "competiciones": {
   "Mundial 2026": {
    "codigo": "WC",
@@ -12503,6 +12503,56 @@ window.DATOS_LIGAS = {
      "Crystal Palace",
      "Arsenal",
      "2026-12-27T19:00:00Z"
+    ],
+    [
+     "Hull City",
+     "Leeds United",
+     "2026-12-29T19:30:00Z"
+    ],
+    [
+     "Tottenham",
+     "Brighton Hove",
+     "2026-12-29T19:30:00Z"
+    ],
+    [
+     "Everton",
+     "Man City",
+     "2026-12-29T20:15:00Z"
+    ],
+    [
+     "Fulham",
+     "Arsenal",
+     "2026-12-30T19:30:00Z"
+    ],
+    [
+     "Coventry City",
+     "Brentford",
+     "2026-12-30T19:30:00Z"
+    ],
+    [
+     "Newcastle",
+     "Nottingham",
+     "2026-12-30T19:30:00Z"
+    ],
+    [
+     "Man United",
+     "Sunderland",
+     "2026-12-30T19:30:00Z"
+    ],
+    [
+     "Crystal Palace",
+     "Bournemouth",
+     "2026-12-30T19:30:00Z"
+    ],
+    [
+     "Aston Villa",
+     "Liverpool",
+     "2026-12-30T20:15:00Z"
+    ],
+    [
+     "Ipswich Town",
+     "Chelsea",
+     "2026-12-30T20:15:00Z"
     ]
    ]
   },
@@ -12512,8 +12562,8 @@ window.DATOS_LIGAS = {
    "nota": "Medias por partido de la temporada en curso",
    "equipos": {
     "Atalanta": [
-     2.25,
-     1.88,
+     2.14,
+     2.14,
      1.43,
      1.71
     ],
@@ -12550,8 +12600,8 @@ window.DATOS_LIGAS = {
     "Genoa": [
      1.25,
      1.5,
-     0.71,
-     1.86
+     0.83,
+     1.67
     ],
     "Inter": [
      3.25,
@@ -12560,8 +12610,8 @@ window.DATOS_LIGAS = {
      2.0
     ],
     "Juventus": [
-     2.0,
-     0.75,
+     2.14,
+     0.57,
      1.14,
      1.57
     ],
@@ -12586,8 +12636,8 @@ window.DATOS_LIGAS = {
     "Monza": [
      2.0,
      1.29,
-     1.25,
-     2.62
+     1.14,
+     2.86
     ],
     "Napoli": [
      1.38,
@@ -20960,7 +21010,7 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Otavio Ataide",
+      "Otávio",
       "DEF",
       0
      ],
