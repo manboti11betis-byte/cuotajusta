@@ -873,6 +873,11 @@ window.DATOS_LIGAS = {
       1
      ],
      [
+      "Augustine Boakye",
+      "DEL",
+      0
+     ],
+     [
       "Brandon Thomas-Asante",
       "DEL",
       0
@@ -905,11 +910,6 @@ window.DATOS_LIGAS = {
      [
       "Prince Adu",
       "DEL",
-      0
-     ],
-     [
-      "Augustine Boakye",
-      "MED",
       0
      ],
      [
@@ -6627,8 +6627,8 @@ window.DATOS_LIGAS = {
     "Celta": [
      1.25,
      1.0,
-     0.43,
-     1.43
+     0.5,
+     1.38
     ],
     "Deportivo": [
      1.25,
@@ -6643,7 +6643,7 @@ window.DATOS_LIGAS = {
      1.12
     ],
     "Espanyol": [
-     0.86,
+     0.88,
      1.0,
      1.25,
      1.12
@@ -9277,11 +9277,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Pablo García",
-      "DEL",
-      0
-     ],
-     [
       "Yassir Zabiri",
       "DEL",
       0
@@ -9333,6 +9328,11 @@ window.DATOS_LIGAS = {
      ],
      [
       "José Manuel",
+      "DEF",
+      0
+     ],
+     [
+      "Pablo García",
       "DEF",
       0
      ],
@@ -9509,8 +9509,8 @@ window.DATOS_LIGAS = {
      1.0
     ],
     "Hull City": [
-     1.43,
-     0.86,
+     1.5,
+     0.75,
      1.29,
      1.14
     ],
@@ -9565,8 +9565,8 @@ window.DATOS_LIGAS = {
     "Tottenham": [
      1.38,
      1.0,
-     0.83,
-     0.83
+     0.71,
+     1.0
     ]
    },
    "plantillas": {
@@ -12562,8 +12562,8 @@ window.DATOS_LIGAS = {
    "nota": "Medias por partido de la temporada en curso",
    "equipos": {
     "Atalanta": [
-     2.14,
-     2.14,
+     2.25,
+     1.88,
      1.43,
      1.71
     ],
@@ -12600,8 +12600,8 @@ window.DATOS_LIGAS = {
     "Genoa": [
      1.25,
      1.5,
-     0.83,
-     1.67
+     0.71,
+     1.86
     ],
     "Inter": [
      3.25,
@@ -12610,8 +12610,8 @@ window.DATOS_LIGAS = {
      2.0
     ],
     "Juventus": [
-     2.14,
-     0.57,
+     2.0,
+     0.75,
      1.14,
      1.57
     ],
@@ -12636,8 +12636,8 @@ window.DATOS_LIGAS = {
     "Monza": [
      2.0,
      1.29,
-     1.14,
-     2.86
+     1.25,
+     2.62
     ],
     "Napoli": [
      1.38,
