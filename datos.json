@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-18",
  "competiciones": {
   "Mundial 2026": {
    "codigo": "WC",
@@ -1547,6 +1547,11 @@
       0
      ],
      [
+      "Morgan Rogers",
+      "DEL",
+      0
+     ],
+     [
       "Noni Madueke",
       "DEL",
       0
@@ -1583,11 +1588,6 @@
      ],
      [
       "Kobbie Mainoo",
-      "MED",
-      0
-     ],
-     [
-      "Morgan Rogers",
       "MED",
       0
      ],
@@ -3831,6 +3831,11 @@
       1
      ],
      [
+      "Maxim De Cuyper",
+      "MED",
+      0
+     ],
+     [
       "Nicolas Raskin",
       "MED",
       0
@@ -3857,11 +3862,6 @@
      ],
      [
       "Koni De Winter",
-      "DEF",
-      0
-     ],
-     [
-      "Maxim De Cuyper",
       "DEF",
       0
      ],
@@ -9586,11 +9586,6 @@
       0
      ],
      [
-      "Maalik Hashi",
-      "DEL",
-      0
-     ],
-     [
       "Max Dowman",
       "DEL",
       0
@@ -9870,6 +9865,11 @@
       0
      ],
      [
+      "Morgan Rogers",
+      "DEL",
+      0
+     ],
+     [
       "Pedro Neto",
       "DEL",
       0
@@ -9891,11 +9891,6 @@
      ],
      [
       "Moisés Caicedo",
-      "MED",
-      0
-     ],
-     [
-      "Morgan Rogers",
       "MED",
       0
      ],
@@ -10094,16 +10089,6 @@
     ],
     "Fulham": [
      [
-      "Dan Casey",
-      "DEL",
-      0
-     ],
-     [
-      "Dino Kaiser",
-      "DEL",
-      0
-     ],
-     [
       "Gonzalo García",
       "DEL",
       0
@@ -10261,7 +10246,7 @@
       0
      ],
      [
-      "Joshua Sonni-Lambie",
+      "Jayden Danns",
       "DEL",
       0
      ],
@@ -10342,6 +10327,11 @@
      ],
      [
       "Kostas Tsimikas",
+      "DEF",
+      0
+     ],
+     [
+      "Luke Chambers",
       "DEF",
       0
      ],
@@ -10433,6 +10423,11 @@
       0
      ],
      [
+      "Floyd Samba",
+      "MED",
+      0
+     ],
+     [
       "Mateo Kovačić",
       "MED",
       0
@@ -10456,6 +10451,11 @@
       "Joško Gvardiol",
       "DEF",
       1
+     ],
+     [
+      "Kaden Braithwaite",
+      "DEF",
+      0
      ],
      [
       "Marc Guéhi",
@@ -10521,11 +10521,6 @@
      ],
      [
       "Bryan Mbeumo",
-      "DEL",
-      0
-     ],
-     [
-      "Daniel Armer",
       "DEL",
       0
      ],
@@ -10662,11 +10657,6 @@
     ],
     "Newcastle": [
      [
-      "Afner Cá",
-      "DEL",
-      0
-     ],
-     [
       "Anthony Elanga",
       "DEL",
       0
@@ -10799,11 +10789,6 @@
       0
      ],
      [
-      "Archie Lightfoot",
-      "DEL",
-      0
-     ],
-     [
       "Brian Brobbey",
       "DEL",
       0
@@ -10819,11 +10804,6 @@
       0
      ],
      [
-      "Joe Cowan",
-      "DEL",
-      0
-     ],
-     [
       "Malick Fofana",
       "DEL",
       0
@@ -10835,6 +10815,11 @@
      ],
      [
       "Romaine Mundle",
+      "DEL",
+      0
+     ],
+     [
+      "Timur Tuterov",
       "DEL",
       0
      ],
@@ -11169,6 +11154,11 @@
      ],
      [
       "Lucas Gourna-Douath",
+      "MED",
+      0
+     ],
+     [
+      "Matt Crooks",
       "MED",
       0
      ],
@@ -11539,11 +11529,6 @@
       0
      ],
      [
-      "Grady McDonnell",
-      "DEL",
-      0
-     ],
-     [
       "Igor Jesus",
       "DEL",
       0
@@ -11624,6 +11609,11 @@
       0
      ],
      [
+      "Ousmane Diomande",
+      "DEF",
+      1
+     ],
+     [
       "John",
       "POR",
       0
@@ -11640,11 +11630,6 @@
      ]
     ],
     "Crystal Palace": [
-     [
-      "Charlie Walker-Smith",
-      "DEL",
-      0
-     ],
      [
       "Darío Osorio",
       "DEL",
@@ -11707,11 +11692,6 @@
      ],
      [
       "Jefferson Lerma",
-      "MED",
-      0
-     ],
-     [
-      "Nathanael Kalembo",
       "MED",
       0
      ],
@@ -11868,6 +11848,11 @@
       0
      ],
      [
+      "Maxim De Cuyper",
+      "MED",
+      0
+     ],
+     [
       "Pascal Groß",
       "MED",
       0
@@ -11904,11 +11889,6 @@
      ],
      [
       "Mats Wieffer",
-      "DEF",
-      0
-     ],
-     [
-      "Maxim De Cuyper",
       "DEF",
       0
      ],
@@ -12552,6 +12532,11 @@
      "Ipswich Town",
      "Chelsea",
      "2026-12-30T20:15:00Z"
+    ],
+    [
+     "Leeds United",
+     "Everton",
+     "2027-01-01T20:00:00Z"
     ]
    ]
   },

@@ -1,6 +1,6 @@
 // Este archivo lo actualiza automaticamente la GitHub Action.
 window.DATOS_LIGAS = {
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-18",
  "competiciones": {
   "Mundial 2026": {
    "codigo": "WC",
@@ -1548,6 +1548,11 @@ window.DATOS_LIGAS = {
       0
      ],
      [
+      "Morgan Rogers",
+      "DEL",
+      0
+     ],
+     [
       "Noni Madueke",
       "DEL",
       0
@@ -1584,11 +1589,6 @@ window.DATOS_LIGAS = {
      ],
      [
       "Kobbie Mainoo",
-      "MED",
-      0
-     ],
-     [
-      "Morgan Rogers",
       "MED",
       0
      ],
@@ -3832,6 +3832,11 @@ window.DATOS_LIGAS = {
       1
      ],
      [
+      "Maxim De Cuyper",
+      "MED",
+      0
+     ],
+     [
       "Nicolas Raskin",
       "MED",
       0
@@ -3858,11 +3863,6 @@ window.DATOS_LIGAS = {
      ],
      [
       "Koni De Winter",
-      "DEF",
-      0
-     ],
-     [
-      "Maxim De Cuyper",
       "DEF",
       0
      ],
@@ -9587,11 +9587,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Maalik Hashi",
-      "DEL",
-      0
-     ],
-     [
       "Max Dowman",
       "DEL",
       0
@@ -9871,6 +9866,11 @@ window.DATOS_LIGAS = {
       0
      ],
      [
+      "Morgan Rogers",
+      "DEL",
+      0
+     ],
+     [
       "Pedro Neto",
       "DEL",
       0
@@ -9892,11 +9892,6 @@ window.DATOS_LIGAS = {
      ],
      [
       "Moisés Caicedo",
-      "MED",
-      0
-     ],
-     [
-      "Morgan Rogers",
       "MED",
       0
      ],
@@ -10095,16 +10090,6 @@ window.DATOS_LIGAS = {
     ],
     "Fulham": [
      [
-      "Dan Casey",
-      "DEL",
-      0
-     ],
-     [
-      "Dino Kaiser",
-      "DEL",
-      0
-     ],
-     [
       "Gonzalo García",
       "DEL",
       0
@@ -10262,7 +10247,7 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Joshua Sonni-Lambie",
+      "Jayden Danns",
       "DEL",
       0
      ],
@@ -10343,6 +10328,11 @@ window.DATOS_LIGAS = {
      ],
      [
       "Kostas Tsimikas",
+      "DEF",
+      0
+     ],
+     [
+      "Luke Chambers",
       "DEF",
       0
      ],
@@ -10434,6 +10424,11 @@ window.DATOS_LIGAS = {
       0
      ],
      [
+      "Floyd Samba",
+      "MED",
+      0
+     ],
+     [
       "Mateo Kovačić",
       "MED",
       0
@@ -10457,6 +10452,11 @@ window.DATOS_LIGAS = {
       "Joško Gvardiol",
       "DEF",
       1
+     ],
+     [
+      "Kaden Braithwaite",
+      "DEF",
+      0
      ],
      [
       "Marc Guéhi",
@@ -10522,11 +10522,6 @@ window.DATOS_LIGAS = {
      ],
      [
       "Bryan Mbeumo",
-      "DEL",
-      0
-     ],
-     [
-      "Daniel Armer",
       "DEL",
       0
      ],
@@ -10663,11 +10658,6 @@ window.DATOS_LIGAS = {
     ],
     "Newcastle": [
      [
-      "Afner Cá",
-      "DEL",
-      0
-     ],
-     [
       "Anthony Elanga",
       "DEL",
       0
@@ -10800,11 +10790,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Archie Lightfoot",
-      "DEL",
-      0
-     ],
-     [
       "Brian Brobbey",
       "DEL",
       0
@@ -10820,11 +10805,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Joe Cowan",
-      "DEL",
-      0
-     ],
-     [
       "Malick Fofana",
       "DEL",
       0
@@ -10836,6 +10816,11 @@ window.DATOS_LIGAS = {
      ],
      [
       "Romaine Mundle",
+      "DEL",
+      0
+     ],
+     [
+      "Timur Tuterov",
       "DEL",
       0
      ],
@@ -11170,6 +11155,11 @@ window.DATOS_LIGAS = {
      ],
      [
       "Lucas Gourna-Douath",
+      "MED",
+      0
+     ],
+     [
+      "Matt Crooks",
       "MED",
       0
      ],
@@ -11540,11 +11530,6 @@ window.DATOS_LIGAS = {
       0
      ],
      [
-      "Grady McDonnell",
-      "DEL",
-      0
-     ],
-     [
       "Igor Jesus",
       "DEL",
       0
@@ -11625,6 +11610,11 @@ window.DATOS_LIGAS = {
       0
      ],
      [
+      "Ousmane Diomande",
+      "DEF",
+      1
+     ],
+     [
       "John",
       "POR",
       0
@@ -11641,11 +11631,6 @@ window.DATOS_LIGAS = {
      ]
     ],
     "Crystal Palace": [
-     [
-      "Charlie Walker-Smith",
-      "DEL",
-      0
-     ],
      [
       "Darío Osorio",
       "DEL",
@@ -11708,11 +11693,6 @@ window.DATOS_LIGAS = {
      ],
      [
       "Jefferson Lerma",
-      "MED",
-      0
-     ],
-     [
-      "Nathanael Kalembo",
       "MED",
       0
      ],
@@ -11869,6 +11849,11 @@ window.DATOS_LIGAS = {
       0
      ],
      [
+      "Maxim De Cuyper",
+      "MED",
+      0
+     ],
+     [
       "Pascal Groß",
       "MED",
       0
@@ -11905,11 +11890,6 @@ window.DATOS_LIGAS = {
      ],
      [
       "Mats Wieffer",
-      "DEF",
-      0
-     ],
-     [
-      "Maxim De Cuyper",
       "DEF",
       0
      ],
@@ -12553,6 +12533,11 @@ window.DATOS_LIGAS = {
      "Ipswich Town",
      "Chelsea",
      "2026-12-30T20:15:00Z"
+    ],
+    [
+     "Leeds United",
+     "Everton",
+     "2027-01-01T20:00:00Z"
     ]
    ]
   },
