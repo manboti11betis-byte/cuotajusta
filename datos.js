@@ -1,6 +1,6 @@
 // Este archivo lo actualiza automaticamente la GitHub Action.
 window.DATOS_LIGAS = {
- "actualizado": "2026-12-18",
+ "actualizado": "2026-12-19",
  "competiciones": {
   "Mundial 2026": {
    "codigo": "WC",
@@ -9440,6 +9440,26 @@ window.DATOS_LIGAS = {
      "Athletic",
      "Real Betis",
      "2026-12-21T20:00:00Z"
+    ],
+    [
+     "Rayo Vallecano",
+     "Atleti",
+     "2027-01-02T13:00:00Z"
+    ],
+    [
+     "Levante",
+     "Valencia",
+     "2027-01-02T15:15:00Z"
+    ],
+    [
+     "Real Sociedad",
+     "Osasuna",
+     "2027-01-02T17:30:00Z"
+    ],
+    [
+     "Espanyol",
+     "Barça",
+     "2027-01-02T20:00:00Z"
     ]
    ]
   },
@@ -12538,6 +12558,41 @@ window.DATOS_LIGAS = {
      "Leeds United",
      "Everton",
      "2027-01-01T20:00:00Z"
+    ],
+    [
+     "Brighton Hove",
+     "Man United",
+     "2027-01-02T12:30:00Z"
+    ],
+    [
+     "Brentford",
+     "Crystal Palace",
+     "2027-01-02T15:00:00Z"
+    ],
+    [
+     "Arsenal",
+     "Ipswich Town",
+     "2027-01-02T15:00:00Z"
+    ],
+    [
+     "Sunderland",
+     "Hull City",
+     "2027-01-02T15:00:00Z"
+    ],
+    [
+     "Liverpool",
+     "Coventry City",
+     "2027-01-02T15:00:00Z"
+    ],
+    [
+     "Nottingham",
+     "Fulham",
+     "2027-01-02T15:00:00Z"
+    ],
+    [
+     "Bournemouth",
+     "Aston Villa",
+     "2027-01-02T17:30:00Z"
     ]
    ]
   },
@@ -12577,8 +12632,8 @@ window.DATOS_LIGAS = {
      2.12
     ],
     "Frosinone": [
-     2.88,
-     1.25,
+     2.78,
+     1.78,
      1.71,
      2.29
     ],
@@ -12591,8 +12646,8 @@ window.DATOS_LIGAS = {
     "Inter": [
      3.25,
      1.25,
-     2.43,
-     2.0
+     2.75,
+     1.88
     ],
     "Juventus": [
      2.0,
@@ -12603,12 +12658,12 @@ window.DATOS_LIGAS = {
     "Lazio": [
      2.12,
      1.0,
-     2.43,
-     0.71
+     2.88,
+     0.88
     ],
     "Lecce": [
-     0.86,
-     2.14,
+     0.88,
+     2.5,
      1.0,
      1.62
     ],
@@ -15593,16 +15648,6 @@ window.DATOS_LIGAS = {
    },
    "partidos": [
     [
-     "Frosinone",
-     "Lazio",
-     "2026-12-18T17:30:00Z"
-    ],
-    [
-     "Lecce",
-     "Inter",
-     "2026-12-18T19:45:00Z"
-    ],
-    [
      "Sassuolo",
      "Parma",
      "2026-12-19T14:00:00Z"
@@ -15641,6 +15686,31 @@ window.DATOS_LIGAS = {
      "Atalanta",
      "Napoli",
      "2026-12-20T19:45:00Z"
+    ],
+    [
+     "Cagliari",
+     "Genoa",
+     "2027-01-02T11:30:00Z"
+    ],
+    [
+     "Torino",
+     "Venezia FC",
+     "2027-01-02T14:00:00Z"
+    ],
+    [
+     "Fiorentina",
+     "Lazio",
+     "2027-01-02T14:00:00Z"
+    ],
+    [
+     "Roma",
+     "Frosinone",
+     "2027-01-02T17:00:00Z"
+    ],
+    [
+     "Monza",
+     "Milan",
+     "2027-01-02T19:45:00Z"
     ]
    ]
   },
@@ -15662,15 +15732,15 @@ window.DATOS_LIGAS = {
      2.83
     ],
     "Bayern": [
-     3.67,
-     0.83,
+     3.43,
+     0.71,
      1.43,
      1.14
     ],
     "Bremen": [
      2.43,
      1.57,
-     1.33,
+     1.14,
      2.0
     ],
     "Dortmund": [
@@ -18383,11 +18453,6 @@ window.DATOS_LIGAS = {
    },
    "partidos": [
     [
-     "Bayern",
-     "Bremen",
-     "2026-12-18T19:30:00Z"
-    ],
-    [
      "Elversberg",
      "HSV",
      "2026-12-19T14:30:00Z"
@@ -21046,7 +21111,33 @@ window.DATOS_LIGAS = {
     "Strasbourg": "https://crests.football-data.org/576.png",
     "Paris FC": "https://crests.football-data.org/1045.png"
    },
-   "partidos": []
+   "partidos": [
+    [
+     "Brest",
+     "Marseille",
+     "2027-01-02T16:00:00Z"
+    ],
+    [
+     "Troyes",
+     "Stade Rennais",
+     "2027-01-02T20:00:00Z"
+    ],
+    [
+     "Toulouse",
+     "Angers SCO",
+     "2027-01-02T20:00:00Z"
+    ],
+    [
+     "Monaco",
+     "Nice",
+     "2027-01-02T20:00:00Z"
+    ],
+    [
+     "Lorient",
+     "Auxerre",
+     "2027-01-02T20:00:00Z"
+    ]
+   ]
   }
  }
 };
