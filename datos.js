@@ -1,6 +1,6 @@
 // Este archivo lo actualiza automaticamente la GitHub Action.
 window.DATOS_LIGAS = {
- "actualizado": "2026-12-19",
+ "actualizado": "2026-12-20",
  "competiciones": {
   "Mundial 2026": {
    "codigo": "WC",
@@ -6619,8 +6619,8 @@ window.DATOS_LIGAS = {
      1.0
     ],
     "Barça": [
-     3.67,
-     1.22,
+     3.6,
+     1.1,
      4.38,
      0.88
     ],
@@ -6645,8 +6645,8 @@ window.DATOS_LIGAS = {
     "Espanyol": [
      0.88,
      1.0,
-     1.25,
-     1.12
+     1.33,
+     1.0
     ],
     "Getafe": [
      1.0,
@@ -6668,7 +6668,7 @@ window.DATOS_LIGAS = {
     ],
     "Osasuna": [
      1.0,
-     0.5,
+     0.78,
      1.0,
      3.12
     ],
@@ -6693,32 +6693,32 @@ window.DATOS_LIGAS = {
     "Real Sociedad": [
      1.33,
      1.67,
-     2.0,
-     2.38
+     1.78,
+     2.44
     ],
     "Santander": [
      1.88,
      1.88,
-     1.25,
-     2.62
+     1.11,
+     2.78
     ],
     "Sevilla FC": [
-     1.75,
-     1.12,
+     2.0,
+     1.0,
      1.75,
      1.75
     ],
     "Valencia": [
-     0.5,
-     1.88,
+     0.44,
+     1.89,
      1.38,
      1.0
     ],
     "Villarreal": [
      1.62,
      1.0,
-     1.62,
-     1.5
+     1.78,
+     1.44
     ]
    },
    "plantillas": {
@@ -9392,26 +9392,6 @@ window.DATOS_LIGAS = {
    },
    "partidos": [
     [
-     "Sevilla FC",
-     "Santander",
-     "2026-12-19T13:00:00Z"
-    ],
-    [
-     "Valencia",
-     "Espanyol",
-     "2026-12-19T15:15:00Z"
-    ],
-    [
-     "Osasuna",
-     "Villarreal",
-     "2026-12-19T17:30:00Z"
-    ],
-    [
-     "Barça",
-     "Real Sociedad",
-     "2026-12-19T20:00:00Z"
-    ],
-    [
      "Rayo Vallecano",
      "Málaga",
      "2026-12-20T13:00:00Z"
@@ -9460,6 +9440,31 @@ window.DATOS_LIGAS = {
      "Espanyol",
      "Barça",
      "2027-01-02T20:00:00Z"
+    ],
+    [
+     "Villarreal",
+     "Sevilla FC",
+     "2027-01-03T13:00:00Z"
+    ],
+    [
+     "Real Madrid",
+     "Getafe",
+     "2027-01-03T15:15:00Z"
+    ],
+    [
+     "Santander",
+     "Athletic",
+     "2027-01-03T17:30:00Z"
+    ],
+    [
+     "Málaga",
+     "Elche",
+     "2027-01-03T17:30:00Z"
+    ],
+    [
+     "Celta",
+     "Deportivo",
+     "2027-01-03T20:00:00Z"
     ]
    ]
   },
@@ -9481,14 +9486,14 @@ window.DATOS_LIGAS = {
      1.71
     ],
     "Bournemouth": [
-     1.12,
-     0.75,
+     1.11,
+     0.78,
      1.71,
      2.14
     ],
     "Brentford": [
-     2.0,
-     0.62,
+     1.89,
+     1.0,
      1.71,
      1.14
     ],
@@ -9507,8 +9512,8 @@ window.DATOS_LIGAS = {
     "Coventry City": [
      1.5,
      2.12,
-     0.57,
-     2.29
+     0.62,
+     2.12
     ],
     "Crystal Palace": [
      1.57,
@@ -9525,14 +9530,14 @@ window.DATOS_LIGAS = {
     "Fulham": [
      1.14,
      1.71,
-     0.88,
-     1.0
+     0.78,
+     1.22
     ],
     "Hull City": [
      1.5,
      0.75,
-     1.29,
-     1.14
+     1.25,
+     1.25
     ],
     "Ipswich Town": [
      1.14,
@@ -9541,20 +9546,20 @@ window.DATOS_LIGAS = {
      2.38
     ],
     "Leeds United": [
-     1.71,
-     0.57,
+     1.88,
+     0.5,
      0.88,
      1.0
     ],
     "Liverpool": [
-     1.25,
-     0.88,
+     1.33,
+     0.89,
      1.57,
      1.14
     ],
     "Man City": [
-     2.12,
-     1.38,
+     2.11,
+     1.33,
      1.86,
      1.29
     ],
@@ -9567,8 +9572,8 @@ window.DATOS_LIGAS = {
     "Newcastle": [
      1.25,
      1.38,
-     1.57,
-     1.29
+     1.88,
+     1.25
     ],
     "Nottingham": [
      0.86,
@@ -9585,8 +9590,8 @@ window.DATOS_LIGAS = {
     "Tottenham": [
      1.38,
      1.0,
-     0.71,
-     1.0
+     0.75,
+     1.12
     ]
    },
    "plantillas": {
@@ -12405,31 +12410,6 @@ window.DATOS_LIGAS = {
    },
    "partidos": [
     [
-     "Brentford",
-     "Newcastle",
-     "2026-12-19T12:30:00Z"
-    ],
-    [
-     "Leeds United",
-     "Fulham",
-     "2026-12-19T15:00:00Z"
-    ],
-    [
-     "Man City",
-     "Hull City",
-     "2026-12-19T15:00:00Z"
-    ],
-    [
-     "Bournemouth",
-     "Coventry City",
-     "2026-12-19T15:00:00Z"
-    ],
-    [
-     "Liverpool",
-     "Tottenham",
-     "2026-12-19T17:30:00Z"
-    ],
-    [
      "Brighton Hove",
      "Ipswich Town",
      "2026-12-20T14:00:00Z"
@@ -12593,6 +12573,16 @@ window.DATOS_LIGAS = {
      "Bournemouth",
      "Aston Villa",
      "2027-01-02T17:30:00Z"
+    ],
+    [
+     "Chelsea",
+     "Newcastle",
+     "2027-01-03T14:00:00Z"
+    ],
+    [
+     "Man City",
+     "Tottenham",
+     "2027-01-03T16:30:00Z"
     ]
    ]
   },
@@ -15648,21 +15638,6 @@ window.DATOS_LIGAS = {
    },
    "partidos": [
     [
-     "Sassuolo",
-     "Parma",
-     "2026-12-19T14:00:00Z"
-    ],
-    [
-     "Milan",
-     "Como 1907",
-     "2026-12-19T17:00:00Z"
-    ],
-    [
-     "Roma",
-     "Juventus",
-     "2026-12-19T19:45:00Z"
-    ],
-    [
      "Fiorentina",
      "Bologna",
      "2026-12-20T11:30:00Z"
@@ -15711,6 +15686,31 @@ window.DATOS_LIGAS = {
      "Monza",
      "Milan",
      "2027-01-02T19:45:00Z"
+    ],
+    [
+     "Inter",
+     "Sassuolo",
+     "2027-01-03T11:30:00Z"
+    ],
+    [
+     "Udinese",
+     "Atalanta",
+     "2027-01-03T14:00:00Z"
+    ],
+    [
+     "Como 1907",
+     "Lecce",
+     "2027-01-03T14:00:00Z"
+    ],
+    [
+     "Parma",
+     "Napoli",
+     "2027-01-03T17:00:00Z"
+    ],
+    [
+     "Bologna",
+     "Juventus",
+     "2027-01-03T19:45:00Z"
     ]
    ]
   },
@@ -15722,12 +15722,12 @@ window.DATOS_LIGAS = {
     "1. FC Köln": [
      2.29,
      1.0,
-     0.67,
-     1.83
+     0.86,
+     1.86
     ],
     "Augsburg": [
-     2.0,
-     1.14,
+     2.12,
+     1.25,
      2.83,
      2.83
     ],
@@ -15746,20 +15746,20 @@ window.DATOS_LIGAS = {
     "Dortmund": [
      2.14,
      1.0,
-     1.33,
-     0.67
+     1.14,
+     0.86
     ],
     "Elversberg": [
-     2.83,
-     1.83,
+     2.57,
+     1.71,
      1.29,
      2.29
     ],
     "Frankfurt": [
      1.67,
      1.33,
-     1.71,
-     2.43
+     1.62,
+     2.62
     ],
     "Freiburg": [
      2.43,
@@ -15770,8 +15770,8 @@ window.DATOS_LIGAS = {
     "HSV": [
      1.17,
      1.67,
-     0.86,
-     2.57
+     0.88,
+     2.38
     ],
     "Hoffenheim": [
      2.0,
@@ -15780,7 +15780,7 @@ window.DATOS_LIGAS = {
      1.83
     ],
     "Leverkusen": [
-     2.83,
+     3.0,
      1.0,
      2.14,
      1.86
@@ -15792,22 +15792,22 @@ window.DATOS_LIGAS = {
      3.0
     ],
     "Mainz": [
-     1.43,
-     2.43,
+     1.5,
+     2.38,
      2.5,
      1.83
     ],
     "RB Leipzig": [
-     4.0,
-     0.83,
+     3.71,
+     0.71,
      1.71,
      2.57
     ],
     "SC Paderborn": [
      2.14,
      1.57,
-     0.33,
-     1.67
+     0.57,
+     1.86
     ],
     "Schalke": [
      0.1,
@@ -18452,31 +18452,6 @@ window.DATOS_LIGAS = {
     "RB Leipzig": "https://crests.football-data.org/721.png"
    },
    "partidos": [
-    [
-     "Elversberg",
-     "HSV",
-     "2026-12-19T14:30:00Z"
-    ],
-    [
-     "Leverkusen",
-     "Frankfurt",
-     "2026-12-19T14:30:00Z"
-    ],
-    [
-     "Mainz",
-     "1. FC Köln",
-     "2026-12-19T14:30:00Z"
-    ],
-    [
-     "Augsburg",
-     "SC Paderborn",
-     "2026-12-19T14:30:00Z"
-    ],
-    [
-     "RB Leipzig",
-     "Dortmund",
-     "2026-12-19T17:30:00Z"
-    ],
     [
      "Freiburg",
      "Stuttgart",
@@ -21136,6 +21111,26 @@ window.DATOS_LIGAS = {
      "Lorient",
      "Auxerre",
      "2027-01-02T20:00:00Z"
+    ],
+    [
+     "Le Mans",
+     "Olympique Lyon",
+     "2027-01-03T14:00:00Z"
+    ],
+    [
+     "Paris FC",
+     "Le Havre",
+     "2027-01-03T16:15:00Z"
+    ],
+    [
+     "Lille",
+     "Strasbourg",
+     "2027-01-03T16:15:00Z"
+    ],
+    [
+     "RC Lens",
+     "PSG",
+     "2027-01-03T19:45:00Z"
     ]
    ]
   }
