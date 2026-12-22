@@ -1,6 +1,6 @@
 // Este archivo lo actualiza automaticamente la GitHub Action.
 window.DATOS_LIGAS = {
- "actualizado": "2026-12-21",
+ "actualizado": "2026-12-22",
  "competiciones": {
   "Mundial 2026": {
    "codigo": "WC",
@@ -6607,8 +6607,8 @@ window.DATOS_LIGAS = {
      1.88
     ],
     "Athletic": [
-     1.5,
-     0.88,
+     1.56,
+     0.89,
      1.75,
      1.25
     ],
@@ -6681,8 +6681,8 @@ window.DATOS_LIGAS = {
     "Real Betis": [
      1.62,
      1.25,
-     1.88,
-     1.62
+     1.78,
+     1.67
     ],
     "Real Madrid": [
      3.12,
@@ -9397,11 +9397,6 @@ window.DATOS_LIGAS = {
    },
    "partidos": [
     [
-     "Athletic",
-     "Real Betis",
-     "2026-12-21T20:00:00Z"
-    ],
-    [
      "Rayo Vallecano",
      "Atleti",
      "2027-01-02T13:00:00Z"
@@ -9467,8 +9462,8 @@ window.DATOS_LIGAS = {
     "Aston Villa": [
      1.38,
      1.38,
-     2.29,
-     1.71
+     2.25,
+     1.5
     ],
     "Bournemouth": [
      1.11,
@@ -9489,8 +9484,8 @@ window.DATOS_LIGAS = {
      1.0
     ],
     "Chelsea": [
-     2.38,
-     1.62,
+     2.11,
+     1.67,
      1.57,
      2.0
     ],
@@ -12395,11 +12390,6 @@ window.DATOS_LIGAS = {
    },
    "partidos": [
     [
-     "Chelsea",
-     "Aston Villa",
-     "2026-12-21T20:00:00Z"
-    ],
-    [
      "Aston Villa",
      "Leeds United",
      "2026-12-26T12:30:00Z"
@@ -12548,6 +12538,31 @@ window.DATOS_LIGAS = {
      "Man City",
      "Tottenham",
      "2027-01-03T16:30:00Z"
+    ],
+    [
+     "Arsenal",
+     "Brentford",
+     "2027-01-05T19:30:00Z"
+    ],
+    [
+     "Brighton Hove",
+     "Bournemouth",
+     "2027-01-05T19:30:00Z"
+    ],
+    [
+     "Nottingham",
+     "Hull City",
+     "2027-01-05T19:30:00Z"
+    ],
+    [
+     "Everton",
+     "Aston Villa",
+     "2027-01-05T19:30:00Z"
+    ],
+    [
+     "Sunderland",
+     "Liverpool",
+     "2027-01-05T20:15:00Z"
     ]
    ]
   },
@@ -15651,6 +15666,21 @@ window.DATOS_LIGAS = {
      "Bologna",
      "Juventus",
      "2027-01-03T19:45:00Z"
+    ],
+    [
+     "Genoa",
+     "Monza",
+     "2027-01-05T17:30:00Z"
+    ],
+    [
+     "Venezia FC",
+     "Roma",
+     "2027-01-05T17:30:00Z"
+    ],
+    [
+     "Milan",
+     "Fiorentina",
+     "2027-01-05T19:45:00Z"
     ]
    ]
   },
