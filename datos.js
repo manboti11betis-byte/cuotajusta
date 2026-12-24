@@ -1,6 +1,6 @@
 // Este archivo lo actualiza automaticamente la GitHub Action.
 window.DATOS_LIGAS = {
- "actualizado": "2026-12-23",
+ "actualizado": "2026-12-24",
  "competiciones": {
   "Mundial 2026": {
    "codigo": "WC",
@@ -12583,6 +12583,11 @@ window.DATOS_LIGAS = {
      "Leeds United",
      "Man City",
      "2027-01-06T20:15:00Z"
+    ],
+    [
+     "Man United",
+     "Newcastle",
+     "2027-01-07T20:00:00Z"
     ]
    ]
   },
@@ -15726,6 +15731,16 @@ window.DATOS_LIGAS = {
      "Lazio",
      "Inter",
      "2027-01-06T19:45:00Z"
+    ],
+    [
+     "Sassuolo",
+     "Udinese",
+     "2027-01-07T17:30:00Z"
+    ],
+    [
+     "Napoli",
+     "Cagliari",
+     "2027-01-07T19:45:00Z"
     ]
    ]
   },
