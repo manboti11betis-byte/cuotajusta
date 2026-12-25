@@ -1,6 +1,6 @@
 // Este archivo lo actualiza automaticamente la GitHub Action.
 window.DATOS_LIGAS = {
- "actualizado": "2026-12-24",
+ "actualizado": "2026-12-25",
  "competiciones": {
   "Mundial 2026": {
    "codigo": "WC",
@@ -9445,6 +9445,11 @@ window.DATOS_LIGAS = {
      "Real Betis",
      "Alavés",
      "2027-01-04T20:00:00Z"
+    ],
+    [
+     "Elche",
+     "Getafe",
+     "2027-01-08T20:00:00Z"
     ]
    ]
   },
@@ -18481,7 +18486,13 @@ window.DATOS_LIGAS = {
     "Elversberg": "https://crests.football-data.org/719.png",
     "RB Leipzig": "https://crests.football-data.org/721.png"
    },
-   "partidos": []
+   "partidos": [
+    [
+     "Dortmund",
+     "Mainz",
+     "2027-01-08T19:30:00Z"
+    ]
+   ]
   },
   "Ligue 1 (Francia)": {
    "codigo": "FL1",
