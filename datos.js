@@ -1,6 +1,6 @@
 // Este archivo lo actualiza automaticamente la GitHub Action.
 window.DATOS_LIGAS = {
- "actualizado": "2026-12-25",
+ "actualizado": "2026-12-26",
  "competiciones": {
   "Mundial 2026": {
    "codigo": "WC",
@@ -9450,6 +9450,21 @@ window.DATOS_LIGAS = {
      "Elche",
      "Getafe",
      "2027-01-08T20:00:00Z"
+    ],
+    [
+     "Atleti",
+     "Santander",
+     "2027-01-09T13:00:00Z"
+    ],
+    [
+     "Deportivo",
+     "Rayo Vallecano",
+     "2027-01-09T15:15:00Z"
+    ],
+    [
+     "Real Madrid",
+     "Levante",
+     "2027-01-09T20:00:00Z"
     ]
    ]
   },
@@ -15746,6 +15761,21 @@ window.DATOS_LIGAS = {
      "Napoli",
      "Cagliari",
      "2027-01-07T19:45:00Z"
+    ],
+    [
+     "Monza",
+     "Frosinone",
+     "2027-01-09T14:00:00Z"
+    ],
+    [
+     "Roma",
+     "Milan",
+     "2027-01-09T17:00:00Z"
+    ],
+    [
+     "Bologna",
+     "Genoa",
+     "2027-01-09T19:45:00Z"
     ]
    ]
   },
@@ -18491,6 +18521,36 @@ window.DATOS_LIGAS = {
      "Dortmund",
      "Mainz",
      "2027-01-08T19:30:00Z"
+    ],
+    [
+     "Stuttgart",
+     "Augsburg",
+     "2027-01-09T14:30:00Z"
+    ],
+    [
+     "1. FC Köln",
+     "Freiburg",
+     "2027-01-09T14:30:00Z"
+    ],
+    [
+     "Frankfurt",
+     "Schalke",
+     "2027-01-09T14:30:00Z"
+    ],
+    [
+     "Hoffenheim",
+     "Elversberg",
+     "2027-01-09T14:30:00Z"
+    ],
+    [
+     "SC Paderborn",
+     "RB Leipzig",
+     "2027-01-09T14:30:00Z"
+    ],
+    [
+     "M'gladbach",
+     "Bayern",
+     "2027-01-09T17:30:00Z"
     ]
    ]
   },
