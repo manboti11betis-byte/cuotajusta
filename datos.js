@@ -1,6 +1,6 @@
 // Este archivo lo actualiza automaticamente la GitHub Action.
 window.DATOS_LIGAS = {
- "actualizado": "2026-12-26",
+ "actualizado": "2026-12-27",
  "competiciones": {
   "Mundial 2026": {
    "codigo": "WC",
@@ -9465,6 +9465,31 @@ window.DATOS_LIGAS = {
      "Real Madrid",
      "Levante",
      "2027-01-09T20:00:00Z"
+    ],
+    [
+     "Alavés",
+     "Real Sociedad",
+     "2027-01-10T13:00:00Z"
+    ],
+    [
+     "Espanyol",
+     "Real Betis",
+     "2027-01-10T15:15:00Z"
+    ],
+    [
+     "Valencia",
+     "Málaga",
+     "2027-01-10T15:15:00Z"
+    ],
+    [
+     "Athletic",
+     "Villarreal",
+     "2027-01-10T17:30:00Z"
+    ],
+    [
+     "Osasuna",
+     "Barça",
+     "2027-01-10T20:00:00Z"
     ]
    ]
   },
@@ -9480,28 +9505,28 @@ window.DATOS_LIGAS = {
      0.88
     ],
     "Aston Villa": [
-     1.38,
-     1.38,
+     1.44,
+     1.22,
      2.25,
      1.5
     ],
     "Bournemouth": [
      1.11,
      0.78,
-     1.71,
-     2.14
+     1.5,
+     2.0
     ],
     "Brentford": [
      1.89,
      1.0,
-     1.71,
-     1.14
+     1.5,
+     1.0
     ],
     "Brighton Hove": [
      2.62,
      0.38,
-     1.38,
-     1.0
+     1.67,
+     0.89
     ],
     "Chelsea": [
      2.11,
@@ -9522,46 +9547,46 @@ window.DATOS_LIGAS = {
      2.33
     ],
     "Everton": [
-     1.57,
-     1.14,
+     1.38,
+     1.25,
      0.78,
      1.67
     ],
     "Fulham": [
-     1.14,
-     1.71,
+     1.0,
+     2.0,
      0.78,
      1.22
     ],
     "Hull City": [
-     1.5,
-     0.75,
+     1.44,
+     0.78,
      1.25,
      1.25
     ],
     "Ipswich Town": [
-     1.14,
-     1.71,
+     1.0,
+     1.5,
      1.11,
      2.56
     ],
     "Leeds United": [
      1.88,
      0.5,
-     0.88,
-     1.0
+     0.78,
+     1.11
     ],
     "Liverpool": [
      1.33,
      0.89,
-     1.57,
-     1.14
+     1.5,
+     1.12
     ],
     "Man City": [
      2.11,
      1.33,
-     1.86,
-     1.29
+     1.88,
+     1.25
     ],
     "Man United": [
      1.86,
@@ -9570,8 +9595,8 @@ window.DATOS_LIGAS = {
      2.11
     ],
     "Newcastle": [
-     1.25,
-     1.38,
+     1.22,
+     1.44,
      1.88,
      1.25
     ],
@@ -9584,12 +9609,12 @@ window.DATOS_LIGAS = {
     "Sunderland": [
      0.75,
      1.25,
-     1.0,
-     1.88
+     1.11,
+     1.67
     ],
     "Tottenham": [
-     1.38,
-     1.0,
+     1.33,
+     0.89,
      0.75,
      1.12
     ]
@@ -11271,6 +11296,11 @@ window.DATOS_LIGAS = {
     ],
     "Leeds United": [
      [
+      "Callum Mills",
+      "DEL",
+      0
+     ],
+     [
       "Daniel James",
       "DEL",
       0
@@ -12409,41 +12439,6 @@ window.DATOS_LIGAS = {
     "Coventry City": "https://crests.football-data.org/1076.png"
    },
    "partidos": [
-    [
-     "Aston Villa",
-     "Leeds United",
-     "2026-12-26T12:30:00Z"
-    ],
-    [
-     "Everton",
-     "Sunderland",
-     "2026-12-26T15:00:00Z"
-    ],
-    [
-     "Fulham",
-     "Brighton Hove",
-     "2026-12-26T15:00:00Z"
-    ],
-    [
-     "Tottenham",
-     "Bournemouth",
-     "2026-12-26T15:00:00Z"
-    ],
-    [
-     "Ipswich Town",
-     "Brentford",
-     "2026-12-26T15:00:00Z"
-    ],
-    [
-     "Hull City",
-     "Liverpool",
-     "2026-12-26T17:30:00Z"
-    ],
-    [
-     "Newcastle",
-     "Man City",
-     "2026-12-26T20:00:00Z"
-    ],
     [
      "Coventry City",
      "Chelsea",
@@ -15776,6 +15771,31 @@ window.DATOS_LIGAS = {
      "Bologna",
      "Genoa",
      "2027-01-09T19:45:00Z"
+    ],
+    [
+     "Como 1907",
+     "Lazio",
+     "2027-01-10T11:30:00Z"
+    ],
+    [
+     "Fiorentina",
+     "Lecce",
+     "2027-01-10T14:00:00Z"
+    ],
+    [
+     "Parma",
+     "Venezia FC",
+     "2027-01-10T14:00:00Z"
+    ],
+    [
+     "Torino",
+     "Atalanta",
+     "2027-01-10T17:00:00Z"
+    ],
+    [
+     "Inter",
+     "Juventus",
+     "2027-01-10T19:45:00Z"
     ]
    ]
   },
@@ -18551,6 +18571,16 @@ window.DATOS_LIGAS = {
      "M'gladbach",
      "Bayern",
      "2027-01-09T17:30:00Z"
+    ],
+    [
+     "Bremen",
+     "Union Berlin",
+     "2027-01-10T14:30:00Z"
+    ],
+    [
+     "HSV",
+     "Leverkusen",
+     "2027-01-10T16:30:00Z"
     ]
    ]
   },
