@@ -1,6 +1,6 @@
 // Este archivo lo actualiza automaticamente la GitHub Action.
 window.DATOS_LIGAS = {
- "actualizado": "2026-12-27",
+ "actualizado": "2026-12-28",
  "competiciones": {
   "Mundial 2026": {
    "codigo": "WC",
@@ -9490,6 +9490,11 @@ window.DATOS_LIGAS = {
      "Osasuna",
      "Barça",
      "2027-01-10T20:00:00Z"
+    ],
+    [
+     "Sevilla FC",
+     "Celta",
+     "2027-01-11T20:00:00Z"
     ]
    ]
   },
@@ -9501,8 +9506,8 @@ window.DATOS_LIGAS = {
     "Arsenal": [
      2.38,
      0.88,
-     1.12,
-     0.88
+     1.11,
+     0.89
     ],
     "Aston Villa": [
      1.44,
@@ -9531,18 +9536,18 @@ window.DATOS_LIGAS = {
     "Chelsea": [
      2.11,
      1.67,
-     1.57,
-     2.0
+     1.75,
+     1.88
     ],
     "Coventry City": [
-     1.5,
-     2.12,
+     1.44,
+     2.22,
      0.62,
      2.12
     ],
     "Crystal Palace": [
-     1.57,
-     2.43,
+     1.5,
+     2.25,
      1.22,
      2.33
     ],
@@ -9589,8 +9594,8 @@ window.DATOS_LIGAS = {
      1.25
     ],
     "Man United": [
-     1.86,
-     2.29,
+     1.88,
+     2.0,
      0.89,
      2.11
     ],
@@ -9603,8 +9608,8 @@ window.DATOS_LIGAS = {
     "Nottingham": [
      1.0,
      0.88,
-     1.12,
-     1.75
+     1.0,
+     1.78
     ],
     "Sunderland": [
      0.75,
@@ -12439,21 +12444,6 @@ window.DATOS_LIGAS = {
     "Coventry City": "https://crests.football-data.org/1076.png"
    },
    "partidos": [
-    [
-     "Coventry City",
-     "Chelsea",
-     "2026-12-27T14:00:00Z"
-    ],
-    [
-     "Man United",
-     "Nottingham",
-     "2026-12-27T16:30:00Z"
-    ],
-    [
-     "Crystal Palace",
-     "Arsenal",
-     "2026-12-27T19:00:00Z"
-    ],
     [
      "Hull City",
      "Leeds United",
@@ -15796,6 +15786,16 @@ window.DATOS_LIGAS = {
      "Inter",
      "Juventus",
      "2027-01-10T19:45:00Z"
+    ],
+    [
+     "Cagliari",
+     "Sassuolo",
+     "2027-01-11T17:30:00Z"
+    ],
+    [
+     "Udinese",
+     "Napoli",
+     "2027-01-11T19:45:00Z"
     ]
    ]
   },
