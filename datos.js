@@ -1,6 +1,6 @@
 // Este archivo lo actualiza automaticamente la GitHub Action.
 window.DATOS_LIGAS = {
- "actualizado": "2026-12-28",
+ "actualizado": "2026-12-29",
  "competiciones": {
   "Mundial 2026": {
    "codigo": "WC",
@@ -18581,6 +18581,26 @@ window.DATOS_LIGAS = {
      "HSV",
      "Leverkusen",
      "2027-01-10T16:30:00Z"
+    ],
+    [
+     "RB Leipzig",
+     "Stuttgart",
+     "2027-01-12T17:30:00Z"
+    ],
+    [
+     "Mainz",
+     "Hoffenheim",
+     "2027-01-12T19:30:00Z"
+    ],
+    [
+     "Augsburg",
+     "M'gladbach",
+     "2027-01-12T19:30:00Z"
+    ],
+    [
+     "1. FC Köln",
+     "Dortmund",
+     "2027-01-12T19:30:00Z"
     ]
    ]
   },
