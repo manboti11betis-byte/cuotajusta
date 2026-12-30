@@ -1,6 +1,6 @@
 // Este archivo lo actualiza automaticamente la GitHub Action.
 window.DATOS_LIGAS = {
- "actualizado": "2026-12-29",
+ "actualizado": "2026-12-30",
  "competiciones": {
   "Mundial 2026": {
    "codigo": "WC",
@@ -9530,8 +9530,8 @@ window.DATOS_LIGAS = {
     "Brighton Hove": [
      2.62,
      0.38,
-     1.67,
-     0.89
+     1.6,
+     0.9
     ],
     "Chelsea": [
      2.11,
@@ -9552,8 +9552,8 @@ window.DATOS_LIGAS = {
      2.33
     ],
     "Everton": [
-     1.38,
-     1.25,
+     1.22,
+     1.11,
      0.78,
      1.67
     ],
@@ -9564,8 +9564,8 @@ window.DATOS_LIGAS = {
      1.22
     ],
     "Hull City": [
-     1.44,
-     0.78,
+     1.3,
+     1.2,
      1.25,
      1.25
     ],
@@ -9578,8 +9578,8 @@ window.DATOS_LIGAS = {
     "Leeds United": [
      1.88,
      0.5,
-     0.78,
-     1.11
+     1.2,
+     1.0
     ],
     "Liverpool": [
      1.33,
@@ -9590,8 +9590,8 @@ window.DATOS_LIGAS = {
     "Man City": [
      2.11,
      1.33,
-     1.88,
-     1.25
+     1.67,
+     1.11
     ],
     "Man United": [
      1.88,
@@ -9618,8 +9618,8 @@ window.DATOS_LIGAS = {
      1.67
     ],
     "Tottenham": [
-     1.33,
-     0.89,
+     1.3,
+     0.9,
      0.75,
      1.12
     ]
@@ -11139,6 +11139,11 @@ window.DATOS_LIGAS = {
       0
      ],
      [
+      "Ben Robinson",
+      "DEL",
+      0
+     ],
+     [
       "Elliot Stroud",
       "DEL",
       0
@@ -12444,21 +12449,6 @@ window.DATOS_LIGAS = {
     "Coventry City": "https://crests.football-data.org/1076.png"
    },
    "partidos": [
-    [
-     "Hull City",
-     "Leeds United",
-     "2026-12-29T19:30:00Z"
-    ],
-    [
-     "Tottenham",
-     "Brighton Hove",
-     "2026-12-29T19:30:00Z"
-    ],
-    [
-     "Everton",
-     "Man City",
-     "2026-12-29T20:15:00Z"
-    ],
     [
      "Fulham",
      "Arsenal",
@@ -18601,6 +18591,26 @@ window.DATOS_LIGAS = {
      "1. FC Köln",
      "Dortmund",
      "2027-01-12T19:30:00Z"
+    ],
+    [
+     "Elversberg",
+     "Frankfurt",
+     "2027-01-13T17:30:00Z"
+    ],
+    [
+     "Freiburg",
+     "HSV",
+     "2027-01-13T19:30:00Z"
+    ],
+    [
+     "Union Berlin",
+     "SC Paderborn",
+     "2027-01-13T19:30:00Z"
+    ],
+    [
+     "Bayern",
+     "Leverkusen",
+     "2027-01-13T19:30:00Z"
     ]
    ]
   },
