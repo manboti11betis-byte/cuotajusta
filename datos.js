@@ -1,6 +1,6 @@
 // Este archivo lo actualiza automaticamente la GitHub Action.
 window.DATOS_LIGAS = {
- "actualizado": "2026-12-30",
+ "actualizado": "2026-12-31",
  "competiciones": {
   "Mundial 2026": {
    "codigo": "WC",
@@ -9506,25 +9506,25 @@ window.DATOS_LIGAS = {
     "Arsenal": [
      2.38,
      0.88,
-     1.11,
-     0.89
+     1.2,
+     0.9
     ],
     "Aston Villa": [
-     1.44,
-     1.22,
+     1.5,
+     1.6,
      2.25,
      1.5
     ],
     "Bournemouth": [
      1.11,
      0.78,
-     1.5,
-     2.0
+     1.56,
+     1.78
     ],
     "Brentford": [
      1.89,
      1.0,
-     1.5,
+     1.67,
      1.0
     ],
     "Brighton Hove": [
@@ -9536,18 +9536,18 @@ window.DATOS_LIGAS = {
     "Chelsea": [
      2.11,
      1.67,
-     1.75,
-     1.88
+     2.0,
+     1.67
     ],
     "Coventry City": [
-     1.44,
-     2.22,
+     1.4,
+     2.3,
      0.62,
      2.12
     ],
     "Crystal Palace": [
-     1.5,
-     2.25,
+     1.33,
+     2.22,
      1.22,
      2.33
     ],
@@ -9570,8 +9570,8 @@ window.DATOS_LIGAS = {
      1.25
     ],
     "Ipswich Town": [
-     1.0,
-     1.5,
+     0.89,
+     1.78,
      1.11,
      2.56
     ],
@@ -9584,8 +9584,8 @@ window.DATOS_LIGAS = {
     "Liverpool": [
      1.33,
      0.89,
-     1.5,
-     1.12
+     1.89,
+     1.22
     ],
     "Man City": [
      2.11,
@@ -9594,28 +9594,28 @@ window.DATOS_LIGAS = {
      1.11
     ],
     "Man United": [
-     1.88,
-     2.0,
+     1.89,
+     1.78,
      0.89,
      2.11
     ],
     "Newcastle": [
-     1.22,
-     1.44,
+     1.3,
+     1.5,
      1.88,
      1.25
     ],
     "Nottingham": [
      1.0,
      0.88,
-     1.0,
-     1.78
+     1.1,
+     1.8
     ],
     "Sunderland": [
      0.75,
      1.25,
-     1.11,
-     1.67
+     1.0,
+     1.7
     ],
     "Tottenham": [
      1.3,
@@ -9890,6 +9890,11 @@ window.DATOS_LIGAS = {
      ]
     ],
     "Chelsea": [
+     [
+      "Chizzy Ezenwata",
+      "DEL",
+      0
+     ],
      [
       "Danny Welbeck",
       "DEL",
@@ -10841,6 +10846,11 @@ window.DATOS_LIGAS = {
     "Sunderland": [
      [
       "Abdoullah Ba",
+      "DEL",
+      0
+     ],
+     [
+      "Ben Kindon",
       "DEL",
       0
      ],
@@ -12449,41 +12459,6 @@ window.DATOS_LIGAS = {
     "Coventry City": "https://crests.football-data.org/1076.png"
    },
    "partidos": [
-    [
-     "Fulham",
-     "Arsenal",
-     "2026-12-30T19:30:00Z"
-    ],
-    [
-     "Coventry City",
-     "Brentford",
-     "2026-12-30T19:30:00Z"
-    ],
-    [
-     "Newcastle",
-     "Nottingham",
-     "2026-12-30T19:30:00Z"
-    ],
-    [
-     "Man United",
-     "Sunderland",
-     "2026-12-30T19:30:00Z"
-    ],
-    [
-     "Crystal Palace",
-     "Bournemouth",
-     "2026-12-30T19:30:00Z"
-    ],
-    [
-     "Aston Villa",
-     "Liverpool",
-     "2026-12-30T20:15:00Z"
-    ],
-    [
-     "Ipswich Town",
-     "Chelsea",
-     "2026-12-30T20:15:00Z"
-    ],
     [
      "Leeds United",
      "Everton",
@@ -18611,6 +18586,11 @@ window.DATOS_LIGAS = {
      "Bayern",
      "Leverkusen",
      "2027-01-13T19:30:00Z"
+    ],
+    [
+     "Schalke",
+     "Bremen",
+     "2027-01-14T19:30:00Z"
     ]
    ]
   },
