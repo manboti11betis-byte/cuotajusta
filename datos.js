@@ -1,6 +1,6 @@
 // Este archivo lo actualiza automaticamente la GitHub Action.
 window.DATOS_LIGAS = {
- "actualizado": "2027-01-01",
+ "actualizado": "2027-01-02",
  "competiciones": {
   "Mundial 2026": {
    "codigo": "WC",
@@ -9500,6 +9500,26 @@ window.DATOS_LIGAS = {
      "Levante",
      "Espanyol",
      "2027-01-15T20:00:00Z"
+    ],
+    [
+     "Villarreal",
+     "Alavés",
+     "2027-01-16T13:00:00Z"
+    ],
+    [
+     "Atleti",
+     "Real Sociedad",
+     "2027-01-16T15:15:00Z"
+    ],
+    [
+     "Real Betis",
+     "Deportivo",
+     "2027-01-16T17:30:00Z"
+    ],
+    [
+     "Málaga",
+     "Real Madrid",
+     "2027-01-16T20:00:00Z"
     ]
    ]
   },
@@ -9559,8 +9579,8 @@ window.DATOS_LIGAS = {
     "Everton": [
      1.22,
      1.11,
-     0.78,
-     1.67
+     0.8,
+     1.8
     ],
     "Fulham": [
      1.0,
@@ -9581,8 +9601,8 @@ window.DATOS_LIGAS = {
      2.56
     ],
     "Leeds United": [
-     1.88,
-     0.5,
+     2.0,
+     0.56,
      1.2,
      1.0
     ],
@@ -12465,11 +12485,6 @@ window.DATOS_LIGAS = {
    },
    "partidos": [
     [
-     "Leeds United",
-     "Everton",
-     "2027-01-01T20:00:00Z"
-    ],
-    [
      "Brighton Hove",
      "Man United",
      "2027-01-02T12:30:00Z"
@@ -12563,6 +12578,41 @@ window.DATOS_LIGAS = {
      "Man United",
      "Newcastle",
      "2027-01-07T20:00:00Z"
+    ],
+    [
+     "Coventry City",
+     "Everton",
+     "2027-01-16T12:30:00Z"
+    ],
+    [
+     "Man City",
+     "Nottingham",
+     "2027-01-16T15:00:00Z"
+    ],
+    [
+     "Chelsea",
+     "Sunderland",
+     "2027-01-16T15:00:00Z"
+    ],
+    [
+     "Liverpool",
+     "Crystal Palace",
+     "2027-01-16T15:00:00Z"
+    ],
+    [
+     "Hull City",
+     "Arsenal",
+     "2027-01-16T15:00:00Z"
+    ],
+    [
+     "Newcastle",
+     "Fulham",
+     "2027-01-16T15:00:00Z"
+    ],
+    [
+     "Aston Villa",
+     "Man United",
+     "2027-01-16T17:30:00Z"
     ]
    ]
   },
@@ -15618,11 +15668,6 @@ window.DATOS_LIGAS = {
    },
    "partidos": [
     [
-     "Cagliari",
-     "Genoa",
-     "2027-01-02T11:30:00Z"
-    ],
-    [
      "Torino",
      "Venezia FC",
      "2027-01-02T14:00:00Z"
@@ -15776,6 +15821,21 @@ window.DATOS_LIGAS = {
      "Atalanta",
      "Roma",
      "2027-01-15T19:45:00Z"
+    ],
+    [
+     "Cagliari",
+     "Como 1907",
+     "2027-01-16T14:00:00Z"
+    ],
+    [
+     "Lazio",
+     "Bologna",
+     "2027-01-16T17:00:00Z"
+    ],
+    [
+     "Napoli",
+     "Fiorentina",
+     "2027-01-16T19:45:00Z"
     ]
    ]
   },
@@ -18611,6 +18671,36 @@ window.DATOS_LIGAS = {
      "Stuttgart",
      "Mainz",
      "2027-01-15T19:30:00Z"
+    ],
+    [
+     "SC Paderborn",
+     "1. FC Köln",
+     "2027-01-16T14:30:00Z"
+    ],
+    [
+     "Hoffenheim",
+     "RB Leipzig",
+     "2027-01-16T14:30:00Z"
+    ],
+    [
+     "HSV",
+     "Augsburg",
+     "2027-01-16T14:30:00Z"
+    ],
+    [
+     "M'gladbach",
+     "Union Berlin",
+     "2027-01-16T14:30:00Z"
+    ],
+    [
+     "Dortmund",
+     "Freiburg",
+     "2027-01-16T14:30:00Z"
+    ],
+    [
+     "Frankfurt",
+     "Bayern",
+     "2027-01-16T17:30:00Z"
     ]
    ]
   },
@@ -21281,6 +21371,31 @@ window.DATOS_LIGAS = {
      "Marseille",
      "Lille",
      "2027-01-15T19:45:00Z"
+    ],
+    [
+     "Angers SCO",
+     "PSG",
+     "2027-01-16T16:15:00Z"
+    ],
+    [
+     "Stade Rennais",
+     "RC Lens",
+     "2027-01-16T19:45:00Z"
+    ],
+    [
+     "Nice",
+     "Le Havre",
+     "2027-01-16T19:45:00Z"
+    ],
+    [
+     "Auxerre",
+     "Troyes",
+     "2027-01-16T19:45:00Z"
+    ],
+    [
+     "Strasbourg",
+     "Le Mans",
+     "2027-01-16T19:45:00Z"
     ]
    ]
   }
